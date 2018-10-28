@@ -1,0 +1,1 @@
+Do I have to initialize before I can do anything else?
