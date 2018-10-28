@@ -1,25 +1,19 @@
-Every year, students ask for a guide to important spreadsheet tips and tricks. The truth is that everyone has their own favorites, but here are some of mine. [LibreOffice Calc](http://www.libreoffice.org/) is my  preferred spreadsheet tool, but most of these forumlas, functions and techniques will work just as well in Microsoft Excel or Google Sheets. 
+Every year, students ask for a guide to important spreadsheet tips and tricks. The truth is that everyone has their own favorites, but here are some of mine. [LibreOffice Calc](http://www.libreoffice.org/) is my  preferred spreadsheet tool, but most of these forumlas, functions and techniques will work just as well in Microsoft Excel or Google Sheets.
 
-### Other Good Roundups
-
-Mary Jo Webster's Favorite Formulas ([PDF](http://extra.twincities.com/car/mj/ExcelClassHandout.pdf)) from NICAR 2011, my own writeup of [=SUMPRODUCT](http://velociraptor.info/notes/?p=1163), an utterly unintuitive tool for counting rows that match two criteria.
-
-## This is a wiki. Corrections and additions are welcome!
-You just need to [create a GitHub account]() and you can edit.
 
 ### A Function For Everything
-Want to know what the mortgage payment on a 30 year, 4.5% loan of $365,291 is? There's a [function for that](https://help.libreoffice.org/Calc/Financial_Functions_Part_One). It's `=PMT(Rate, NPer, PV,FV)` -- or `PMT(0.045/12,30*12,365291,0)`. There are calculators for dang near everything. If you find yourself saying "I wonder if there's a function that will..." go look! Tell you the name of the month that a particular date is in? Yes. The day of the week of a date? Yes. How much interest you've paid on that mortgage after five years? Yes.
+Want to know what the mortgage payment on a 30 year, 4.5% loan of $365,291 is? There's a [function for that](https://help.libreoffice.org/Calc/Financial_Functions_Part_One). It's `=PMT(Rate, NPer, PV,FV)` -- or `PMT(0.045/12,30*12,365291,0)`. There are calculators for pretty much anything. If you find yourself saying "I wonder if there's a function that will..." go look! Tell you the name of the month that a particular date is in? Yes. The day of the week of a date? Yes. How much interest you've paid on that mortgage after five years? Yes.
 
 LibreOffice's function reference is much clearer than Excel's and the functions are very close. So check out either documentation if you're looking for a function but not sure it exists.    
 [LibreOffice Function Reference](https://help.libreoffice.org/Calc/Functions_by_Category ) | [Excel Function Reference](http://office.microsoft.com/en-us/excel-help/excel-functions-by-category-HP005204211.aspx)
 
 ### Ditching the Mouse
-The best way to get faster at using Excel is to quit using the mouse for basic operations like Save, Copy and Paste. If you don't already compulsively hit `⌘s` every time you stop to think, start doing that now. And start using `⌘x` to cut, `⌘c` to copy, and `⌘v`to paste.
+The best way to get faster at using spreadsheets is to quit using the mouse for basic operations like Save, Copy and Paste. If you don't already compulsively hit <kbd>⌘</kbd><kbd>s</kbd> every time you stop to think, start doing that now. And start using <kbd>⌘</kbd><kbd>x</kbd> to cut, <kbd>⌘c<kbd> to copy, and <kbd>⌘</kbd><kbd>v</kbd> to paste.
 
-One more keyboard shortcut to commit to memory: `⌘z` or "undo" -- if you do something wonky and you aren't even sure what the heck you just did, `⌘z`.
+One more keyboard shortcut to commit to memory: <kbd>⌘</kbd><kbd>z</kbd> or "undo" -- if you do something wonky and you aren't even sure what you just did, <kbd>⌘</kbd><kbd>z</kbd>.
 
 ## Text to Columns
-Try downloading Google's <a href="http://www.google.org/flutrends/data.txt">data</a> on <a href="http://www.google.org/flutrends/about/how.html">flu related searches</a>. Use `data > text to columns ...` to <a href="http://support.microsoft.com/kb/214261">break the text block into columns</a>, and use some <a href="http://office.microsoft.com/en-us/excel-help/overview-of-formulas-HA102748997.aspx?CTT=1">Excel formulas</a> to find `=MAX()` values.
+Try downloading Google's <a href="http://www.google.org/flutrends/data.txt">data</a> on <a href="http://www.google.org/flutrends/about/how.html">flu related searches</a>. Use `data > text to columns ...` to <a href="http://support.microsoft.com/kb/214261">break the text block into columns</a>, and use some <a href="http://office.microsoft.com/en-us/excel-help/overview-of-formulas-HA102748997.aspx?CTT=1">Spreadsheet formulas</a> to find `=MAX()` values.
 
 ## Filtering and Transposing
 
@@ -58,7 +52,7 @@ _Tinker!_ Figure out what happens when you drag a formula to the right instead o
 _Read Up_ Or just [read up](http://www.owenbloggers.com/2011/05/13/excel-tip-of-the-week-absolute-and-relative-cell-references/) on relative and absolute cell references. Try hitting <kbd>Command</kbd><kbd>t</kbd> after you add a cell reference, for extra bonus fun.
 
 ### Splitting and combining cells
-Data comes in all kinds of shapes and forms, and you often need to reshape it. OpenRefine is handy for that sometimes, but you can do a lot of reshaping right inside Excel. Let's say I have a list that looks something like this:
+Data comes in all kinds of shapes and forms, and you often need to reshape it. OpenRefine or Workbench are good at that, but you can do a lot of reshaping right inside your spreadsheet. Let's say I have a list that looks something like this:
 
 > Bartlett, Sarah – Professor; Director, Urban Reporting   
 > Beinart, Peter – Associate Professor, National Political Reporting, Opinion Writing   
@@ -200,5 +194,10 @@ _Try it_ -- see if you can reproduce this with a compound function instead of a 
 
 
 
-### Pivot Tables
+## Pivot Tables
 Far and away the most confusing and powerful feature of any spreadsheet program is the Pivot Table. A pivot table lets you reshape rows and columns. (coming soon!)
+
+
+# Other Good Roundups
+
+Mary Jo Webster's Favorite Formulas ([PDF](http://extra.twincities.com/car/mj/ExcelClassHandout.pdf)) from NICAR 2011, my own writeup of [=SUMPRODUCT](http://velociraptor.info/notes/?p=1163), an utterly unintuitive tool for counting rows that match two criteria.
