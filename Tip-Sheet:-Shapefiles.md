@@ -1,16 +1,16 @@
-To make a (web-based) map you need either a file that defines the outlines of the shapes in the map (state boundaries are shapes, as are zip codes -- they're both "polygons") or the latitude and longitude of each point on your map.
+To make a (web-based) map you need either a file that defines the outlines of the shapes in the map (state boundaries are shapes, as are zip codes -- they're both "polygons") or the latitude and longitude of each point on your map. If you need to convert addresses to lat/lon points, you need the [Geocoding Tip Sheet](https://github.com/amandabee/workshops/wiki/Tip-Sheet:-Geocoding)
 
-There are two file types that you'll encounter. A "Shapefile" is actually a .zip of a handful of different database files. A "KML" is a single file in Google's mapping format. 
+There are two file types that you'll encounter. A "Shapefile" is actually a .zip of a handful of different database files. A "KML" is a single file in Google's mapping format.
 
 ## Finding Shapefiles (and KML files)
 
-Things to try: 
+Where to Start:
 + [Google Fusion Table search](http://www.google.com/fusiontables/search)
 + [GeoCommons](http://geocommons.com/)
 + [CartoDB's Common Data](https://cunydata.cartodb.com/dashboard/common_data)
-+ [Census.gov](https://www.census.gov/geo/maps-data/), especially [Tiger](https://www.census.gov/geo/maps-data/data/tiger.html). 
++ [Census.gov](https://www.census.gov/geo/maps-data/), especially [Tiger](https://www.census.gov/geo/maps-data/data/tiger.html).
 
-[CUNY's research center](http://researchcenter.journalism.cuny.edu/digital-maps-database/) maintains some though the database is not kept up to date, so always look for the source URL. 
+[CUNY's research center](http://researchcenter.journalism.cuny.edu/digital-maps-database/) maintains some though the database is not kept up to date, so always look for the source URL.
 
 ### International
 
@@ -25,7 +25,7 @@ US State Boundaries: http://geocommons.com/overlays/21519
 #### SF Bay Area
 There are good data portals for San Francisco, Oakland, Alameda County: they all include shapefiles.
 
-[Transbase](http://transbasesf.org/transbase/) is a great round up of San Francisco data, provided by the Department of Public Health. 
+[Transbase](http://transbasesf.org/transbase/) is a great round up of San Francisco data, provided by the Department of Public Health.
 
 #### NYC
 
@@ -38,9 +38,9 @@ Play with what happens when you right click in a Google map and select "What's H
 ](./Tip-Sheet:-Geocoding) on this wiki.
 
 # Using Shape Files in Carto
-In CartoDB, you have to use some SQL to join a data table to a table with polygons in it. 
+In CartoDB, you have to use some SQL to join a data table to a table with polygons in it.
 
-Here's one example of my query. I have two tables, one called `births2010` and the other `nycd` -- the latter is my shapefile. Both have a column called `borocd` (in `births_by_cd` I used `=CONCATENATE()` to make that column out of two columns, one with the boro code, the other with the district 
+Here's one example of my query. I have two tables, one called `births2010` and the other `nycd` -- the latter is my shapefile. Both have a column called `borocd` (in `births_by_cd` I used `=CONCATENATE()` to make that column out of two columns, one with the boro code, the other with the district
 number.
 
     UPDATE births2010
