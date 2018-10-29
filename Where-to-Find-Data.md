@@ -1,34 +1,33 @@
-It isn't hyperbole: journalists today have access to more data than ever before. And we have better tools available to digest and display that data. So where should you look for reliable data?
+Where should you look for reliable data?
 
 This is a wiki -- all you need to contribute is a Github account -- so please feel free to chime in!
 
 ### Lists of Lists
 + [OKFN Open Data Index](https://index.okfn.org/)
-+ [A portal of portals](http://dataportals.org/) -- this is a swamp, though. 
++ [A portal of portals](http://dataportals.org/) -- this is a swamp, though.
 + [Data.World](https://data.world/) is another swamp, but a rich one.
++ [New Media @ UCB](https://newmedia.report/tutorials/) includes a few tutorials on finding specific types of data (scroll to the bottom to find those)
 
-
-+ [Open Data Charter's Anti-Corruption Guide](https://opendatacharter.net/wp-content/themes/proparty/assets/anticorruption_guide.pdf) is a resource for key data sources to examine. 
++ [Open Data Charter's Anti-Corruption Guide](https://opendatacharter.net/wp-content/themes/proparty/assets/anticorruption_guide.pdf) is a resource for key data sources to examine.
 
 ### State level data
 + Search Systems maintains a database of available [public records by US states and Canadian provinces](http://publicrecords.searchsystems.net/United_States_Free_Public_Records_by_State). The site itself is vague about who runs it -- it is [registered to a Tim Kostner of CA](http://www.whois.com/whois/searchsystems.net). Use your judgement!
 
 ### Demographics
-+ [US Census](http://www.cenus.gov) is a huge resource.
-+ The National Historical Geographic Information System ([NHGIS](https://www.nhgis.org/) ) provides, free of charge, aggregate census data and GIS-compatible boundary files for the United States between 1790 and 2013. 
++ [US Census](http://www.cenus.gov) is the first place to start. [Census Reporter](https://censusreporter.org/) is perhaps a more accessible census data portal.
 + [United Nations databases](http://data.un.org)
 + [International census data](http://www.census.gov/population/international/links/stat_int.html)
 + [General Social Survey](http://www3.norc.org/GSS+Website/) gathers data on contemporary American society in order to monitor and explain trends and constants in attitudes, behaviors, and attributes. Some questions go back 70+ years. GSS is compiled by NORC, a research organization at University of Chicago.
 + [FedStats](http://www.fedstats.gov/)
-+ [FRED](http://research.stlouisfed.org/fred2/) collates 240,000 US and international data sets related to economic indicators. State by state employment and population, for instance. 
++ [FRED](http://research.stlouisfed.org/fred2/) collates 240,000 US and international data sets related to economic indicators. State by state employment and population, for instance.
 
 #### Children
 + [National Center for Children in Poverty](http://nccp.org/tools/demographics/)
-+ I put together [a great rundown](Where-to-Find-Data-(Juvenile-Justice-Edition)) of juvenile justice data sources. 
++ I put together [a great rundown](Where-to-Find-Data-(Juvenile-Justice-Edition)) of juvenile justice data sources.
 + [Child Welfare Statistics](https://www.childwelfare.gov/topics/systemwide/statistics/childwelfare-foster/)
 + [AFCARS](http://www.acf.hhs.gov/programs/cb/research-data-technology/statistics-research/afcars) or  Adoption and Foster Care Analysis and Reporting System
 + [The Center for State Foster Care and Adoption Data](http://www.chapinhall.org/news/spotlight/center-state-foster-care-and-adoption-data)
-+ HHS Administration for Children & Families [Child Welfare Outcomes Report](http://www.acf.hhs.gov/programs/cb/resource/cwo-09-12) is a PDF, but you can get [state-by-state data](http://cwoutcomes.acf.hhs.gov/data/tables/four_two?year=2013&viz=table&states[]=5&states[]=33&state=&region=) as well. 
++ HHS Administration for Children & Families [Child Welfare Outcomes Report](http://www.acf.hhs.gov/programs/cb/resource/cwo-09-12) is a PDF, but you can get [state-by-state data](http://cwoutcomes.acf.hhs.gov/data/tables/four_two?year=2013&viz=table&states[]=5&states[]=33&state=&region=) as well.
 
 
 ### Health Information
@@ -38,12 +37,12 @@ This is a wiki -- all you need to contribute is a Github account -- so please fe
 + [Medicare](http://www.cms.gov/Research-Statistics-Data-and-Systems/Research-Statistics-Data-and-Systems.html)
 + [CDC](http://www.cdc.gov/datastatistics/)
 + [World Health Organization](http://www.who.int/research/en/), World Bank, NGOs, UN
-+ Charles Ornstein at ProPublica compiled an excellent guide to [Covering the Opioid Epidemic With Data](https://docs.google.com/document/d/1JFv1OCl3T0ONs_IHPTAs2KGdcz8Sor5iDBkiwzde9Eg/edit) -- it is a rich round up of health care data sources. 
++ Charles Ornstein at ProPublica compiled an excellent guide to [Covering the Opioid Epidemic With Data](https://docs.google.com/document/d/1JFv1OCl3T0ONs_IHPTAs2KGdcz8Sor5iDBkiwzde9Eg/edit) -- it is a rich round up of health care data sources.
 
 ### Courts
-+ [PACER](http://www.pacer.gov/) provides electronic access to U.S. Federal District and Bankruptcy Courts; [RECAP](https://www.recapthelaw.org) can give you free access to court filings that RECAP users have previously accessed. 
++ [PACER](http://www.pacer.gov/) provides electronic access to U.S. Federal District and Bankruptcy Courts; [RECAP](https://www.recapthelaw.org) can give you free access to court filings that RECAP users have previously accessed.
 + [TRAC](http://trac.syr.edu/) keeps excellent data on US immigration courts, as well as the IRS, DEA, ATF and FBI. They maintain a great series on [judicial case loads](http://tracfed.syr.edu/judges/interp/)
-+ I put together [a great rundown](Where-to-Find-Data-(Juvenile-Justice-Edition)) of juvenile justice data sources. 
++ I put together [a great rundown](Where-to-Find-Data:-Juvenile-Justice) of juvenile justice data sources for a project with JJIE.
 
 ### Veterans Affairs
 
@@ -61,7 +60,7 @@ This is a wiki -- all you need to contribute is a Github account -- so please fe
 + [Department of Commerce](https://www.commerce.gov/economicindicators)
 
 ### Immigration Resources
-+ [TRAC](http://trac.syr.edu/immigration/index.html) keeps excellent data on US immigration courts, backlogs, proceedings and deportations. 
++ [TRAC](http://trac.syr.edu/immigration/index.html) keeps excellent data on US immigration courts, backlogs, proceedings and deportations.
 
 ### Weather, Disasters and the Environment
 + IRE's tips for [covering Superstorm Sandy](http://ire.org/resource-center/hurricane-sandy/) are full of great resources
@@ -71,25 +70,25 @@ This is a wiki -- all you need to contribute is a Github account -- so please fe
 + NOAA maintains loads of historical [temperature data](http://www.nodc.noaa.gov/General/temperature.html) as well as [State of the Climate](http://www.ncdc.noaa.gov/sotc/), a collection of monthly summaries recapping climate-related occurrences on both a global and national scale.
 
 ### Gun Data
-Spring 2013 we focused the first few weeks on data around guns and gun deaths, and came up with some great resources. 
+Spring 2013 we focused the first few weeks on data around guns and gun deaths, and came up with some great resources.
 
 + [The Law Center to Prevent Gun Violence][4]
 + NRA Institute for Legislative Action
-+ [National Conference of State Legislatures][5] 
-+ [Brady Campaign to Prevent Gun Violence][10] 
++ [National Conference of State Legislatures][5]
++ [Brady Campaign to Prevent Gun Violence][10]
 
-### Education Data 
+### Education Data
 + <https://reportcards.nysed.gov/databasedownload.php>
 + US Department of Education collects data annually from state education departments and combines it into their [Common Core of Data](https://nces.ed.gov/ccd/) and SPLC has [good context](http://www.splc.org/wordpress/?p=6158)
 
 ## More resources:
 CUNY Journalism's Research Center publishes [excellent research guides](http://researchcenter.journalism.cuny.edu/research-guides/)
 
-IRE maintains an impressive [collection of databases](http://www.ire.org/nicar/database-library/) most of which are not free of charge. 
+IRE maintains an impressive [collection of databases](http://www.ire.org/nicar/database-library/) most of which are not free of charge.
 
 The [Knight Center for Journalism in the Americas is offering an online course](http://open.journalismcourses.org/) on data journalism this fall, and students there have been assembling a long list of datasets: https://datajmoocreading.hackpad.com/Datasets-EL3czksysiB
 
-Google's [Public Data Explorer](http://www.google.com/publicdata/directory) is interesting, but you'll want to make sure you understand the provenance of any material you find there. 
+Google's [Public Data Explorer](http://www.google.com/publicdata/directory) is interesting, but you'll want to make sure you understand the provenance of any material you find there.
 
 [Data.gov](https://www.data.gov) is the home of the US Government's open data. Here you will find data, tools, and resources to conduct research, develop web and mobile applications, design data visualizations, and more.
 
