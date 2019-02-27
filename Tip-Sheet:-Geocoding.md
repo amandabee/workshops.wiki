@@ -13,6 +13,8 @@ This is a rough round up of options. I welcome edits that maintain the general t
 + More [suggestions](https://stackoverflow.com/questions/373383/geocoding-libraries)
 
 ## Promising rumors
+Mike Stucka's [command line geocoder](https://github.com/PalmBeachPost/postgeo) uses Google's engine and Python 2. 
+
 R's ggmap package [does geocoding](https://stackoverflow.com/questions/18456075/how-can-i-batch-geocode-street-addresses-from-a-csv-file-in-to-r). [Scroll Down](#r) for a snapshot of how I've used it.
 
 The [Data Science Toolkit](http://www.datasciencetoolkit.org/developerdocs#street2coordinates) includes a geocoder. [Mapbox has a tutorial](https://www.mapbox.com/blog/mapping-google-doc-spreadsheet/) that comes highly recommended.
