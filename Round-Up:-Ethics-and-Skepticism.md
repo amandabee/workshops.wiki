@@ -1,4 +1,4 @@
-There are a whole lot of different ways to misunderstand or be duped by data. This is my round up of good links that illustrate some of the most common problems with relying on data. 
+There are a whole lot of different ways to misunderstand or be duped by data. This is my round up of good links that illustrate some of the most common problems with relying on data. Additions are welcome, but I'm looking for news stories, rather than theoretical examples.
 
 # For Starters
 The Quartz [guide to bad data](https://github.com/Quartz/bad-data-guide) is an excellent round up of ways data goes bad and how to work with it responsibly. Samantha Sunne's review of [challenges and possible pitfalls of data journalism](https://www.americanpressinstitute.org/publications/reports/strategy-studies/challenges-data-journalism/)  is another nice overview. 
