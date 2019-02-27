@@ -1,8 +1,16 @@
-Will even this out but ...
+There are a whole lot of different ways to misunderstand or be duped by data. This is my round up of good links that illustrate some of the most common problems with relying on data. 
 
+# For Starters
+The Quartz [guide to bad data](https://github.com/Quartz/bad-data-guide) is an excellent round up of ways data goes bad and how to work with it responsibly. 
+
+## Data is People. 
+
+
+# Sources
+These course notes are better 
 + https://ucb-dataj.github.io/2018/week7.html
 + https://github.com/amandabee/CUNY-data-storytelling/blob/master/lecture%20notes/skepticism.md
-+ https://github.com/Quartz/bad-data-guide
+
 
 ## Books
 + [How To Lie With Statistics](http://www.amazon.com/How-Lie-Statistics-Darrell-Huff/dp/0393310728), Darrell Huff  
