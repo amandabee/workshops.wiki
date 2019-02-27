@@ -37,6 +37,7 @@ Sometimes there are just quirks in the way data gets recorded --  one report fou
 
 + 311 calls are not a random sample of lived experiences https://nextcity.org/daily/entry/who-is-most-likely-dial-311
 
++ In the 70s, researchers looked at admissions rates at UC Berkeley and found that women were far, far more likely to be rejected. A closer examination revealed that women were more likely to apply to more competitive programs, so department by department, there wasn’t evidence of discrimination. This is a classic in statistics texts. http://vudlab.com/simpsons/ 
 
 ## N/A is Data Too
 Maps, IP addresses, and generalizations:  
@@ -50,19 +51,38 @@ Maps, IP addresses, and generalizations:
 + 538 had to [retract a story on broadband reach](https://fivethirtyeight.com/features/we-used-broadband-data-we-shouldnt-have-heres-what-went-wrong/) because they didn't understand the data they were working from.
 
 
-
-# Sources
+# Not Yet Organized Notes
 These course notes are loosely organized but there's plenty there.
-+ https://ucb-dataj.github.io/2018/week7.html
+
 + https://github.com/amandabee/CUNY-data-storytelling/blob/master/lecture%20notes/skepticism.md
 
 The Fires (Joe Flood) -- The Fires is one of a few excellent stories about the famous burning Bronx of the 1970s. One thing he talks about, which others have also talked about, is the direct relationship between radical cutbacks in FDNY station funding in the Bronx and the rise in fires -- maybe The Bronx was burning because the infrastructure to put fires out had been decimated. RAND's statistical team analyzed precicted citywide response times and determined that the city could safely close a lot of Bronx firehouses -- without acknowledging that those firehouses were some of the busiest in the city and often weren't responding to fires in their immediate vicinity because they were already out fighting fires. So a very "pure" data-driven approach conveniently rationalized shuttering a lot of stations in poor areas.
 
-    [Why The Bronx Burned](https://nypost.com/2010/05/16/why-the-bronx-burned/) (NY Post, May 2010)
-    [Goodreads on The Flood](https://www.goodreads.com/book/show/7906964-the-fires)
-    [Reviews: A City on Fire](https://citylimits.org/2010/06/04/reviews-a-city-on-fire/) (City Limits, June 2010)
++ [Why The Bronx Burned](https://nypost.com/2010/05/16/why-the-bronx-burned/) (NY Post, May 2010)
++ [Goodreads on The Flood](https://www.goodreads.com/book/show/7906964-the-fires)
++ [Reviews: A City on Fire](https://citylimits.org/2010/06/04/reviews-a-city-on-fire/) (City Limits, June 2010)
 
 
+[![I used to think correlation was causation but then I took a statistics course.](https://imgs.xkcd.com/comics/correlation.png)](https://xkcd.com/552/)
+
+*   [Spurious Correlations](http://tylervigen.com/spurious-correlations)
+*   [More Notes](https://github.com/amandabee/CUNY-data-storytelling/blob/master/lecture%20notes/skepticism.md)
+*   [How you tell the story matters](https://archives.cjr.org/cover_story/dark_shadows.php)
+*   Newsrooms cherry pick data, too. [https://www.theatlantic.com/business/archive/2012/09/whats-really-eating-the-family-budget-it-aint-smartphones/262918/](https://www.theatlantic.com/business/archive/2012/09/whats-really-eating-the-family-budget-it-aint-smartphones/262918/)
+
+    https://qz.com/122921/the-chart-tim-cook-doesnt-want-you-to-see/ -- QZ on a very disingenous Apple chart.
+
+    
+
+This is closely related to the ecological fallacy: if I tell you that states with more foreign born residents have more wealthy households, what’s your next question? (Are foreign born people more likely to be wealthy? No.) An older study showed that there was a positive state-by-state correlation between literacy and foreign born populations: areas with high immigrant populations were likely to be more literate. What you don’t know is whether immigrants are likely to be more literate.
+
+http://blog.statwing.com/the-ecological-fallacy/ http://andrewgelman.com/2013/02/03/heuristics-for-identifying-ecological-fallacies/
+
+Question order changes how people respond to questions. This is over a decade old now, but in '03, Americans were more likely to say they support civil unions if you already asked them if they support gay marriage.
+
+    http://www.pewresearch.org/methodology/u-s-survey-research/questionnaire-design/#question-order
+
+Pew has a lot of great research about survey design.
 
 ## Books
 + [How To Lie With Statistics](http://www.amazon.com/How-Lie-Statistics-Darrell-Huff/dp/0393310728), Darrell Huff  
