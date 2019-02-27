@@ -9,13 +9,30 @@ Databases do not burst fully formed from the head of Zeus. The data in them is e
 ### Incentives Corrupt
 The fastest way to reduce the number of felony robberies in a single police precinct is to start classifying incidents as misdemeanors, and there’s good evidence that [New York Police Department precincts did exactly that](https://www.nytimes.com/2003/06/20/nyregion/west-side-crime-statistics-were-softened-police-say.html) when the commissioner started rewarding precincts that got their serious crime rates down.  
 
-It isn't entirely clear why Baltimore County Police Department has more “unfounded” rape complaints than most departments nationwide, but [BuzzFeed News found](https://www.buzzfeednews.com/article/alexcampbell/unfounded) that many of those “unfounded” complaints were never really investigated. By marking them "unfounded" the department kept their "unsolved rape" statistics down. 
+It isn't entirely clear why Baltimore County Police Department has more “unfounded” rape complaints than most departments nationwide, but [BuzzFeed News found](https://www.buzzfeednews.com/article/alexcampbell/unfounded) that many of those “unfounded” complaints were never really investigated. By marking them "unfounded" the department kept their "unsolved rape" statistics down. More reporting on unrecorded rapes that impact data: 
++ https://www.eastbayexpress.com/oakland/too-many-rapes-dismissed/Content?oid=12633555
++ https://www.buzzfeed.com/alexcampbell/unfounded
++ http://www.pulitzer.org/winners/t-christian-miller-propublica-and-ken-armstrong-marshall-projec
 
+
+VA Hospital metrics are highly gameable, often in ways that make problems worse.
++ https://www.nytimes.com/2014/05/29/us/va-report-confirms-improper-waiting-lists-at-phoenix-center.html
++ https://www.wnyc.org/story/manipulating-metrics-veterans-health-care-system
++ https://www.nytimes.com/2018/01/01/us/at-veterans-hospital-in-oregon-a-push-for-better-ratings-puts-patients-at-risk-doctors-say.html
 
 
 ## Inconsistent Data Entry
 
 Sometimes there are just quirks in the way data gets recorded --  one report found that coroners don’t have solid standards about how to decide whether to record a gun death as accident or homicide and as a result, accidental homicides are split between the two categories, making it hard to track down reliable data. 
+
+
+
+
+
+If there's a meaningful reward for moving the numbers, there's a real incentive to move the numbers without changing the underlying issue at all.
+
+And if you see a hospital that advertises high surgical success rates, does that mean they have the best surgeons? Or that they only take easy cases?
+
 
 # Sources
 These course notes are loosely organized but there's plenty there.
