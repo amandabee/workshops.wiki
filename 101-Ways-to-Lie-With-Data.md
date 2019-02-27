@@ -2,6 +2,7 @@ Will even this out but ...
 
 + https://ucb-dataj.github.io/2018/week7.html
 + https://github.com/amandabee/CUNY-data-storytelling/blob/master/lecture%20notes/skepticism.md
++ https://github.com/Quartz/bad-data-guide
 
 ## Books
 + [How To Lie With Statistics](http://www.amazon.com/How-Lie-Statistics-Darrell-Huff/dp/0393310728), Darrell Huff  
