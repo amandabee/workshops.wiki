@@ -25,19 +25,43 @@ VA Hospital metrics are highly gameable, often in ways that make problems worse.
 
 Sometimes there are just quirks in the way data gets recorded --  one report found that coroners don’t have solid standards about how to decide whether to record a gun death as accident or homicide and as a result, accidental homicides are split between the two categories, making it hard to track down reliable data. 
 
+## Test Data Only Captures Test Takers
+    
++ A widely cited (but rarely sourced) statistic says that in the UK [90% of fetuses diagnosed with Down Syndrome are aborted](https://slate.com/human-interest/2018/05/how-down-syndrome-is-redefining-the-abortion-debate.html). Worldwide, rates are [lower but comparable](https://obgyn.onlinelibrary.wiley.com/doi/full/10.1002/pd.2910_). That sounds dramatic until you consider the fact the the only way to test for trisomy 21, amniocentesis, is relatively invasive. There's no reason to test a growing fetus for Down Syndrome if you don't plan to act on the test results. 
+
++ Any time you see a hospital that advertises high surgical success rates, ask whether that means they have the best surgeons or that they only take easy cases. 
+
++ Crime Statistics always reflect enforcement priorities. Chicago Sun Times ran a story about exceptionally high crime rates at CTA stations, but the "crime spike" turned out to be turnstile jumping. 
+  + https://web.archive.org/web/20130303021058/http://www.suntimes.com/opinions/letters/18515250-474/story-misses-the-mark-on-cta-crime.html 
+  + http://wbezdata.tumblr.com/post/44257873024/cta-sun-times-get-in-data-fight
+
++ 311 calls are not a random sample of lived experiences https://nextcity.org/daily/entry/who-is-most-likely-dial-311
 
 
+## N/A is Data Too
+Maps, IP addresses, and generalizations:  
++ https://splinternews.com/how-an-internet-mapping-glitch-turned-a-random-kansas-f-1793856052 
++ https://splinternews.com/this-is-the-new-digital-center-of-the-united-states-1793856143
++ https://source.opennews.org/articles/distrust-your-data
++ https://www.buzzfeed.com/ryanhatesthis/who-watches-more-porn-republicans-or-democrats 
++ https://www.vox.com/2014/4/21/5636040/whats-the-matter-with-kansas-and-porn 
 
+# Understand Your Data
++ 538 had to [retract a story on broadband reach](https://fivethirtyeight.com/features/we-used-broadband-data-we-shouldnt-have-heres-what-went-wrong/) because they didn't understand the data they were working from.
 
-If there's a meaningful reward for moving the numbers, there's a real incentive to move the numbers without changing the underlying issue at all.
-
-And if you see a hospital that advertises high surgical success rates, does that mean they have the best surgeons? Or that they only take easy cases?
 
 
 # Sources
 These course notes are loosely organized but there's plenty there.
 + https://ucb-dataj.github.io/2018/week7.html
 + https://github.com/amandabee/CUNY-data-storytelling/blob/master/lecture%20notes/skepticism.md
+
+The Fires (Joe Flood) -- The Fires is one of a few excellent stories about the famous burning Bronx of the 1970s. One thing he talks about, which others have also talked about, is the direct relationship between radical cutbacks in FDNY station funding in the Bronx and the rise in fires -- maybe The Bronx was burning because the infrastructure to put fires out had been decimated. RAND's statistical team analyzed precicted citywide response times and determined that the city could safely close a lot of Bronx firehouses -- without acknowledging that those firehouses were some of the busiest in the city and often weren't responding to fires in their immediate vicinity because they were already out fighting fires. So a very "pure" data-driven approach conveniently rationalized shuttering a lot of stations in poor areas.
+
+    [Why The Bronx Burned](https://nypost.com/2010/05/16/why-the-bronx-burned/) (NY Post, May 2010)
+    [Goodreads on The Flood](https://www.goodreads.com/book/show/7906964-the-fires)
+    [Reviews: A City on Fire](https://citylimits.org/2010/06/04/reviews-a-city-on-fire/) (City Limits, June 2010)
+
 
 
 ## Books
