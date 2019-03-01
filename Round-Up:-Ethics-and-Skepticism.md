@@ -112,12 +112,14 @@ And not everything should be published, even if you have the data. A few example
 + I haven't culled the good stuff from my older classes but I will. https://github.com/amandabee/CUNY-data-storytelling/blob/master/lecture%20notes/skepticism.md
 
 ## Unsorted / To Review
+
+Copy pasta'd a bunch of notes when this came up on NICAR-L recently.
+
 + [Distrust Your Data: Jacob Harris on Six Ways to Make Mistakes with Data](http://envnewsbits.info/2014/05/29/distrust-your-data-jacob-harris-on-six-ways-to-make-mistakes-with-data/)
 + [Bad Science](http://www.badscience.net/), Ben Goldacre  
 + The [Data Journalism](https://ethics.journalists.org/topics/data-journalism/) module at [ONA ethics](https://ethics.journalists.org/)
 
 
-Copy pasta'd a bunch of notes when this came up on NICAR-L recently.
 
 There's a chapter in Ethics for Digital Journalists
 <https://www.palgrave.com/br/book/9783319972824> on ethics in data
