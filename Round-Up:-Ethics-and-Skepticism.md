@@ -1,7 +1,15 @@
 There are a whole lot of different ways to misunderstand or be duped by data. This is my round up of good links that illustrate some of the most common problems with relying on data. Additions are welcome, but I'm looking for news stories, rather than theoretical examples.
 
+Your job, as a reporter, is to put the data in context. Sometimes that means making an honest decision about whether or not maps are even the right way to tell the story, because [how you tell a story matters](https://archives.cjr.org/cover_story/dark_shadows.php).
+
 # For Starters
 The Quartz [guide to bad data](https://github.com/Quartz/bad-data-guide) is an excellent round up of ways data goes bad and how to work with it responsibly. Samantha Sunne's review of [challenges and possible pitfalls of data journalism](https://www.americanpressinstitute.org/publications/reports/strategy-studies/challenges-data-journalism/)  is another nice overview.
+
+## Correlation is not Causation
+
+[![I used to think correlation was causation but then I took a statistics course.](https://imgs.xkcd.com/comics/correlation.png)](https://xkcd.com/552/)
+
+You knew that, right? So here are some [Spurious Correlations](http://tylervigen.com/spurious-correlations) for you.
 
 ## Data is People.
 Databases do not burst fully formed from the head of Zeus. The data in them is either entered by people or gathered by devices built and placed by people. That means that you can't report on data without talking to _people_.
@@ -20,7 +28,6 @@ VA Hospital metrics are highly gameable, often in ways that make problems worse.
 + https://www.wnyc.org/story/manipulating-metrics-veterans-health-care-system
 + https://www.nytimes.com/2018/01/01/us/at-veterans-hospital-in-oregon-a-push-for-better-ratings-puts-patients-at-risk-doctors-say.html
 
-
 ## Inconsistent Data Entry
 
 Sometimes there are just quirks in the way data gets recorded --  one report found that coroners don’t have solid standards about how to decide whether to record a gun death as accident or homicide and as a result, accidental homicides are split between the two categories, making it hard to track down reliable data.
@@ -30,7 +37,6 @@ Sometimes there are just quirks in the way data gets recorded --  one report fou
 [The Fires](https://www.worldcat.org/title/fires-how-a-computer-formula-big-ideas-and-the-best-of-intentions-burned-down-new-york-city-and-determined-the-future-of-cities/oclc/639159649) (Joe Flood, 2011) is one of a few excellent stories about the famous burning Bronx of the 1970s. One thing he covers in detail is the direct relationship between radical cutbacks in FDNY station funding in the Bronx and the rise in serious fires. The Bronx was burning because the infrastructure to put fires out had been decimated. Those closures were the outcome of a data driven process that had it's own holes: RAND's statistical team analyzed citywide response times and determined that the city could safely close a lot of Bronx firehouses -- without acknowledging that those firehouses were some of the busiest in the city and often weren't responding to fires in their immediate vicinity because they were already out fighting fires. So a very "pure" data-driven approach conveniently rationalized shuttering a lot of stations in poor areas. See also:  [Why The Bronx Burned](https://nypost.com/2010/05/16/why-the-bronx-burned/) (NY Post, May 2010) | [Goodreads on The Flood](https://www.goodreads.com/book/show/7906964-the-fires) | [Reviews: A City on Fire](https://citylimits.org/2010/06/04/reviews-a-city-on-fire/) (City Limits, June 2010)
 
 Newsrooms cherry pick data, too. After the Wall Street Journal published a story arguing that [Cellphones Are Eating The Family Budget](https://www.wsj.com/articles/SB10000872396390444083304578018731890309450), the Atlantic took a closer look at the data and begged to differ: [What's Really Eating the Family Budget? It Ain't Smartphones](https://www.theatlantic.com/business/archive/2012/09/whats-really-eating-the-family-budget-it-aint-smartphones/262918/) (The Atlantic, 2012)
-
 
 ## Test Data Only Captures Test Takers
 
@@ -46,8 +52,16 @@ Newsrooms cherry pick data, too. After the Wall Street Journal published a story
 
 + In the 70s, researchers looked at admissions rates at UC Berkeley and found that women were far, far more likely to be rejected. A closer examination revealed that women were more likely to apply to more competitive programs, so department by department, there wasn’t evidence of discrimination. This is a classic in statistics texts. http://vudlab.com/simpsons/
 
+## Groups Are Not People
+I tell you that states with more foreign born residents have more wealthy households, what’s your next question? (Are foreign born people more likely to be wealthy? No.) One study found a positive state-by-state correlation between literacy and foreign born populations: areas with high immigrant populations were likely to be more literate. That does not mean that immigrants are more likely to be literate.
+
+Statwing's blog has a nice overview of [the ecological fallacy](http://blog.statwing.com/the-ecological-fallacy/) and Statistics Professor Andrew Gelman [added some thoughs](http://andrewgelman.com/2013/02/03/heuristics-for-identifying-ecological-fallacies/)
+
 ## N/A is Data Too
-Maps, IP addresses, and generalizations:
+
+Look up 850 Bryant Street in San Francisco and see if you can guess why an exceptional number of [crimes in San Francisco](https://data.sfgov.org/Public-Safety/Police-Department-Incident-Reports-2018-to-Present/wg3w-h783) are mapped to that address.
+
+Maps, IP addresses, and generalizations -- there are a few interesting ways to get data organized geographically by IP address, but you need to know how your data source handles unknown locations or you'll end up attributing a lot of things to the middle of Kansas:
 + https://splinternews.com/how-an-internet-mapping-glitch-turned-a-random-kansas-f-1793856052
 + https://splinternews.com/this-is-the-new-digital-center-of-the-united-states-1793856143
 + https://source.opennews.org/articles/distrust-your-data
@@ -68,25 +82,18 @@ Pew has a lot of great research about survey design. One thing they've establish
 <script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
 
 
+# Charts, tho!
+
+We haven't even begun to dig into all the ways that we can use bad visualization to misrepresent perfectly good data, but [I'd love to add your examples](https://github.com/amandabee/workshops/issues)!
+
+For now, here's [QZ on a very disingenous Apple chart](https://qz.com/122921/the-chart-tim-cook-doesnt-want-you-to-see/).
+
+
+-----------------------------------------------------------------
 # Not Yet Organized Notes
-These course notes are loosely organized but there's plenty there.
 
-+ https://github.com/amandabee/CUNY-data-storytelling/blob/master/lecture%20notes/skepticism.md
++ I haven't culled the good stuff from my older classes but I will. https://github.com/amandabee/CUNY-data-storytelling/blob/master/lecture%20notes/skepticism.md
 
-[![I used to think correlation was causation but then I took a statistics course.](https://imgs.xkcd.com/comics/correlation.png)](https://xkcd.com/552/)
-
-*   [Spurious Correlations](http://tylervigen.com/spurious-correlations)
-*   [More Notes](https://github.com/amandabee/CUNY-data-storytelling/blob/master/lecture%20notes/skepticism.md)
-*   [How you tell the story matters](https://archives.cjr.org/cover_story/dark_shadows.php)
-*  
-
-    https://qz.com/122921/the-chart-tim-cook-doesnt-want-you-to-see/ -- QZ on a very disingenous Apple chart.
-
-
-
-This is closely related to the ecological fallacy: if I tell you that states with more foreign born residents have more wealthy households, what’s your next question? (Are foreign born people more likely to be wealthy? No.) An older study showed that there was a positive state-by-state correlation between literacy and foreign born populations: areas with high immigrant populations were likely to be more literate. What you don’t know is whether immigrants are likely to be more literate.
-
-http://blog.statwing.com/the-ecological-fallacy/ |  http://andrewgelman.com/2013/02/03/heuristics-for-identifying-ecological-fallacies/
 
 
 
@@ -113,29 +120,22 @@ API covered a few other angles, including public employee salaries:
 + https://www.americanpressinstitute.org/publications/reports/strategy-studies/challenges-data-journalism/
 
 ## Unsorted / To Review
-If you need a reading, there's a chapter in Ethics for Digital Journalists
+
+Copy pasta'd a bunch of notes when this came up on NICAR-L recently.
+
+There's a chapter in Ethics for Digital Journalists
 <https://www.palgrave.com/br/book/9783319972824> on ethics in data
-journalism - I published it as a series of blog posts on OJB too:
-https://onlinejournalismblog.com/2013/09/13/ethics-in-data-journalism-accuracy/
+journalism - See also: https://onlinejournalismblog.com/2013/09/13/ethics-in-data-journalism-accuracy
 
-This paper from a Nordic data journalism conference may be useful too:
-https://jyx.jyu.fi/bitstream/handle/123456789/58616/ETHICS%20OF%20DATA%20JOURNALISMI.pdf?se
-+quence=1&isAllowed=y
+ paper from a Nordic data journalism conference:
+https://jyx.jyu.fi/bitstream/handle/123456789/58616/ETHICS%20OF%20DATA%20JOURNALISMI.pdf
 
-I keep a list of resources and examples related to ethics in data
-journalism here - including some related to big data:
-https://pinboard.in/u:paulbradshaw/t:ethics+dj
+Paul Bradshaw's list of resources and examples related to ethics in data journalism here - including some related to big data: https://pinboard.in/u:paulbradshaw/t:ethics+dj
 
-This piece also goes into some reflection about the gun map scenario and
-the role of forums like NICAR in discussing ethics:
-http://datadrivenjournalism.net/news_and_analysis/ethical_questions_in_data_journalism_and_
-+the_power_of_online_discussion
+reflection about the gun map scenario and the role of forums like NICAR in discussing ethics: http://datadrivenjournalism.net/news_and_analysis/ethical_questions_in_data_journalism_and_the_power_of_online_discussion
 
-
-
-
-I haven’t listened to the presentations, but the Markkula Center did an event a while back:
+Markkula Center event:
 + https://www.scu.edu/ethics/focus-areas/journalism-ethics/resources/data-journalism-ethics/
 
-Finally, I’ve used this piece on scraping a time or two in my digital ethics class:
+Ethics of scraping: 
 + https://gijn.org/2015/08/12/on-the-ethics-of-web-scraping-and-data-journalism/
