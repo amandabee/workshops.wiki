@@ -88,38 +88,34 @@ We haven't even begun to dig into all the ways that we can use bad visualization
 
 For now, here's [QZ on a very disingenous Apple chart](https://qz.com/122921/the-chart-tim-cook-doesnt-want-you-to-see/).
 
+# Deciding what to publish
+
+[How you tell a story](https://archives.cjr.org/cover_story/dark_shadows.php) makes a big difference in what your readers take from your reporting.
+
+And not everything should be published, even if you have the data. A few examples, but there are more:
+
++ Gun Ownership: https://www.karmapeiro.com/2013/01/04/hasta-donde-llega-la-etica-en-el-periodismodedatos/
++ Public employee salaries: https://www.americanpressinstitute.org/publications/reports/strategy-studies/challenges-data-journalism/
+
+# There are also books
++ [How To Lie With Statistics](https://www.worldcat.org/title/how-to-lie-with-statistics/oclc/1014298802/editions?editionsView=true&referer=br), Darrell Huff  
++ [Bad Pharma](http://www.worldcat.org/oclc/958145662), Ben Goldacre (2014)
++ [Numbers Rule Your World](http://www.worldcat.org/oclc/426811960), Kaiser Fung (2011)
++ [The Tiger That Isn't](https://www.worldcat.org/title/tiger-that-isnt-seeing-through-a-world-of-numbers/oclc/650852967/editions?referer=di&editionsView=true), Blastland and Dilnot (2009)
++ [The Victory Lab](http://www.thevictorylab.com/), Sasha Issenberg  
++ [The numbers game : why everything you know about football is wrong](http://www.amazon.com/The-Numbers-Game-Everything-Soccer/dp/0143124560), Chris Anderson and David Sally (2014)
++ [The Signal and The Noise: why so many predictions fail-- but some don't](http://www.worldcat.org/oclc/957075673), Nate Silver (2015)
 
 -----------------------------------------------------------------
 # Not Yet Organized Notes
 
 + I haven't culled the good stuff from my older classes but I will. https://github.com/amandabee/CUNY-data-storytelling/blob/master/lecture%20notes/skepticism.md
 
-
-
-
-## Books
-+ [How To Lie With Statistics](http://www.amazon.com/How-Lie-Statistics-Darrell-Huff/dp/0393310728), Darrell Huff  
-+ [Bad Pharma](http://www.amazon.com/Bad-Pharma-Companies-Mislead-Patients/dp/0865478007), Ben Goldacre  
-+ [Numbers Rule Your World](http://www.amazon.com/Numbers-Rule-Your-World-Probabilities/dp/0071626530), Kaiser Fung  
-+ [The Tiger That Isn't](http://www.amazon.com/The-Tiger-That-Isnt-Through/dp/1861978391), Blastland and Dilnot  
-+ [The Victory Lab](http://www.thevictorylab.com/), Sasha Issenberg  
-+ [The Numbers Game](http://www.amazon.com/The-Numbers-Game-Everything-Soccer/dp/0143124560), Anderson and Sally  
-+ [The Signal and The Noise](http://www.amazon.com/The-Signal-Noise-Predictions-Fail-but/dp/0143125087), Nate Silver
-
-## Articles
+## Unsorted / To Review
 + [Distrust Your Data: Jacob Harris on Six Ways to Make Mistakes with Data](http://envnewsbits.info/2014/05/29/distrust-your-data-jacob-harris-on-six-ways-to-make-mistakes-with-data/)
 + [Bad Science](http://www.badscience.net/), Ben Goldacre  
 + The [Data Journalism](https://ethics.journalists.org/topics/data-journalism/) module at [ONA ethics](https://ethics.journalists.org/)
 
-## What not to publish
-
-Some things are private: https://www.karmapeiro.com/2013/01/04/hasta-donde-llega-la-etica-en-el-periodismodedatos/
-
-
-API covered a few other angles, including public employee salaries:
-+ https://www.americanpressinstitute.org/publications/reports/strategy-studies/challenges-data-journalism/
-
-## Unsorted / To Review
 
 Copy pasta'd a bunch of notes when this came up on NICAR-L recently.
 
@@ -137,5 +133,5 @@ reflection about the gun map scenario and the role of forums like NICAR in discu
 Markkula Center event:
 + https://www.scu.edu/ethics/focus-areas/journalism-ethics/resources/data-journalism-ethics/
 
-Ethics of scraping: 
+Ethics of scraping:
 + https://gijn.org/2015/08/12/on-the-ethics-of-web-scraping-and-data-journalism/
