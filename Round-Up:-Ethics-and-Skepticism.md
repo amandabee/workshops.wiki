@@ -25,6 +25,13 @@ VA Hospital metrics are highly gameable, often in ways that make problems worse.
 
 Sometimes there are just quirks in the way data gets recorded --  one report found that coroners don’t have solid standards about how to decide whether to record a gun death as accident or homicide and as a result, accidental homicides are split between the two categories, making it hard to track down reliable data.
 
+## Cherry Picking Corrupts Your Results
+
+[The Fires](https://www.worldcat.org/title/fires-how-a-computer-formula-big-ideas-and-the-best-of-intentions-burned-down-new-york-city-and-determined-the-future-of-cities/oclc/639159649) (Joe Flood, 2011) is one of a few excellent stories about the famous burning Bronx of the 1970s. One thing he covers in detail is the direct relationship between radical cutbacks in FDNY station funding in the Bronx and the rise in serious fires. The Bronx was burning because the infrastructure to put fires out had been decimated. Those closures were the outcome of a data driven process that had it's own holes: RAND's statistical team analyzed citywide response times and determined that the city could safely close a lot of Bronx firehouses -- without acknowledging that those firehouses were some of the busiest in the city and often weren't responding to fires in their immediate vicinity because they were already out fighting fires. So a very "pure" data-driven approach conveniently rationalized shuttering a lot of stations in poor areas. See also:  [Why The Bronx Burned](https://nypost.com/2010/05/16/why-the-bronx-burned/) (NY Post, May 2010) | [Goodreads on The Flood](https://www.goodreads.com/book/show/7906964-the-fires) | [Reviews: A City on Fire](https://citylimits.org/2010/06/04/reviews-a-city-on-fire/) (City Limits, June 2010)
+
+Newsrooms cherry pick data, too. After the Wall Street Journal published a story arguing that [Cellphones Are Eating The Family Budget](https://www.wsj.com/articles/SB10000872396390444083304578018731890309450), the Atlantic took a closer look at the data and begged to differ: [What's Really Eating the Family Budget? It Ain't Smartphones](https://www.theatlantic.com/business/archive/2012/09/whats-really-eating-the-family-budget-it-aint-smartphones/262918/) (The Atlantic, 2012)
+
+
 ## Test Data Only Captures Test Takers
 
 + A widely cited (but rarely sourced) statistic says that in the UK [90% of fetuses diagnosed with Down Syndrome are aborted](https://slate.com/human-interest/2018/05/how-down-syndrome-is-redefining-the-abortion-debate.html). Worldwide, rates are [lower but comparable](https://obgyn.onlinelibrary.wiley.com/doi/full/10.1002/pd.2910_). That sounds dramatic until you consider the fact the the only way to test for trisomy 21, amniocentesis, is relatively invasive. There's no reason to test a growing fetus for Down Syndrome if you don't plan to act on the test results.
@@ -53,13 +60,9 @@ Maps, IP addresses, and generalizations:
 # Be Skeptical of Surveys
 
 ## What did you ask first?
-Pew has a lot of great research about survey design. One thing they've established is that question order changes how people respond to questions. In 2003, Americans were more likely to say they support civil unions if they had already been asked whether they support gay marriage. Read their full report on [questionnaire design](http://www.pewresearch.org/methodology/u-s-survey-research/questionnaire-design/#question-order) for more findings. 
+Pew has a lot of great research about survey design. One thing they've established is that question order changes how people respond to questions. In 2003, Americans were more likely to say they support civil unions if they had already been asked whether they support gay marriage. Read their full report on [questionnaire design](http://www.pewresearch.org/methodology/u-s-survey-research/questionnaire-design/#question-order) for more findings.
 
-
-
-
-
-## What was the question?
+## What was the question again?
 
 <blockquote class="twitter-tweet" data-lang="en"><p lang="en" dir="ltr">Keeping my powder dry on this one. I&#39;d like to see how the question was worded. Did it use the word &quot;source,&quot; without defining it? It&#39;s a term of art with a specific meaning that may have been misunderstood by some respondents. <a href="https://t.co/X6qzf3TA6x">https://t.co/X6qzf3TA6x</a></p>&mdash; Scott Klein (@kleinmatic) <a href="https://twitter.com/kleinmatic/status/1100495475688521728?ref_src=twsrc%5Etfw">February 26, 2019</a></blockquote>
 <script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
@@ -70,19 +73,12 @@ These course notes are loosely organized but there's plenty there.
 
 + https://github.com/amandabee/CUNY-data-storytelling/blob/master/lecture%20notes/skepticism.md
 
-The Fires (Joe Flood) -- The Fires is one of a few excellent stories about the famous burning Bronx of the 1970s. One thing he talks about, which others have also talked about, is the direct relationship between radical cutbacks in FDNY station funding in the Bronx and the rise in fires -- maybe The Bronx was burning because the infrastructure to put fires out had been decimated. RAND's statistical team analyzed precicted citywide response times and determined that the city could safely close a lot of Bronx firehouses -- without acknowledging that those firehouses were some of the busiest in the city and often weren't responding to fires in their immediate vicinity because they were already out fighting fires. So a very "pure" data-driven approach conveniently rationalized shuttering a lot of stations in poor areas.
-
-+ [Why The Bronx Burned](https://nypost.com/2010/05/16/why-the-bronx-burned/) (NY Post, May 2010)
-+ [Goodreads on The Flood](https://www.goodreads.com/book/show/7906964-the-fires)
-+ [Reviews: A City on Fire](https://citylimits.org/2010/06/04/reviews-a-city-on-fire/) (City Limits, June 2010)
-
-
 [![I used to think correlation was causation but then I took a statistics course.](https://imgs.xkcd.com/comics/correlation.png)](https://xkcd.com/552/)
 
 *   [Spurious Correlations](http://tylervigen.com/spurious-correlations)
 *   [More Notes](https://github.com/amandabee/CUNY-data-storytelling/blob/master/lecture%20notes/skepticism.md)
 *   [How you tell the story matters](https://archives.cjr.org/cover_story/dark_shadows.php)
-*   Newsrooms cherry pick data, too. [https://www.theatlantic.com/business/archive/2012/09/whats-really-eating-the-family-budget-it-aint-smartphones/262918/](https://www.theatlantic.com/business/archive/2012/09/whats-really-eating-the-family-budget-it-aint-smartphones/262918/)
+*  
 
     https://qz.com/122921/the-chart-tim-cook-doesnt-want-you-to-see/ -- QZ on a very disingenous Apple chart.
 
