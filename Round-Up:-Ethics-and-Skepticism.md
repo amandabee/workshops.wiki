@@ -1,15 +1,15 @@
 There are a whole lot of different ways to misunderstand or be duped by data. This is my round up of good links that illustrate some of the most common problems with relying on data. Additions are welcome, but I'm looking for news stories, rather than theoretical examples.
 
 # For Starters
-The Quartz [guide to bad data](https://github.com/Quartz/bad-data-guide) is an excellent round up of ways data goes bad and how to work with it responsibly. Samantha Sunne's review of [challenges and possible pitfalls of data journalism](https://www.americanpressinstitute.org/publications/reports/strategy-studies/challenges-data-journalism/)  is another nice overview. 
+The Quartz [guide to bad data](https://github.com/Quartz/bad-data-guide) is an excellent round up of ways data goes bad and how to work with it responsibly. Samantha Sunne's review of [challenges and possible pitfalls of data journalism](https://www.americanpressinstitute.org/publications/reports/strategy-studies/challenges-data-journalism/)  is another nice overview.
 
-## Data is People. 
-Databases do not burst fully formed from the head of Zeus. The data in them is either entered by people or gathered by devices built and placed by people. That means that you can't report on data without talking to _people_. 
+## Data is People.
+Databases do not burst fully formed from the head of Zeus. The data in them is either entered by people or gathered by devices built and placed by people. That means that you can't report on data without talking to _people_.
 
 ### Incentives Corrupt
 The fastest way to reduce the number of felony robberies in a single police precinct is to start classifying incidents as misdemeanors, and there’s good evidence that [New York Police Department precincts did exactly that](https://www.nytimes.com/2003/06/20/nyregion/west-side-crime-statistics-were-softened-police-say.html) when the commissioner started rewarding precincts that got their serious crime rates down.  
 
-It isn't entirely clear why Baltimore County Police Department has more “unfounded” rape complaints than most departments nationwide, but [BuzzFeed News found](https://www.buzzfeednews.com/article/alexcampbell/unfounded) that many of those “unfounded” complaints were never really investigated. By marking them "unfounded" the department kept their "unsolved rape" statistics down. More reporting on unrecorded rapes that impact data: 
+It isn't entirely clear why Baltimore County Police Department has more “unfounded” rape complaints than most departments nationwide, but [BuzzFeed News found](https://www.buzzfeednews.com/article/alexcampbell/unfounded) that many of those “unfounded” complaints were never really investigated. By marking them "unfounded" the department kept their "unsolved rape" statistics down. More reporting on unrecorded rapes that impact data:
 + https://www.eastbayexpress.com/oakland/too-many-rapes-dismissed/Content?oid=12633555
 + https://www.buzzfeed.com/alexcampbell/unfounded
 + http://www.pulitzer.org/winners/t-christian-miller-propublica-and-ken-armstrong-marshall-projec
@@ -23,32 +23,46 @@ VA Hospital metrics are highly gameable, often in ways that make problems worse.
 
 ## Inconsistent Data Entry
 
-Sometimes there are just quirks in the way data gets recorded --  one report found that coroners don’t have solid standards about how to decide whether to record a gun death as accident or homicide and as a result, accidental homicides are split between the two categories, making it hard to track down reliable data. 
+Sometimes there are just quirks in the way data gets recorded --  one report found that coroners don’t have solid standards about how to decide whether to record a gun death as accident or homicide and as a result, accidental homicides are split between the two categories, making it hard to track down reliable data.
 
 ## Test Data Only Captures Test Takers
-    
-+ A widely cited (but rarely sourced) statistic says that in the UK [90% of fetuses diagnosed with Down Syndrome are aborted](https://slate.com/human-interest/2018/05/how-down-syndrome-is-redefining-the-abortion-debate.html). Worldwide, rates are [lower but comparable](https://obgyn.onlinelibrary.wiley.com/doi/full/10.1002/pd.2910_). That sounds dramatic until you consider the fact the the only way to test for trisomy 21, amniocentesis, is relatively invasive. There's no reason to test a growing fetus for Down Syndrome if you don't plan to act on the test results. 
 
-+ Any time you see a hospital that advertises high surgical success rates, ask whether that means they have the best surgeons or that they only take easy cases. 
++ A widely cited (but rarely sourced) statistic says that in the UK [90% of fetuses diagnosed with Down Syndrome are aborted](https://slate.com/human-interest/2018/05/how-down-syndrome-is-redefining-the-abortion-debate.html). Worldwide, rates are [lower but comparable](https://obgyn.onlinelibrary.wiley.com/doi/full/10.1002/pd.2910_). That sounds dramatic until you consider the fact the the only way to test for trisomy 21, amniocentesis, is relatively invasive. There's no reason to test a growing fetus for Down Syndrome if you don't plan to act on the test results.
 
-+ Crime Statistics always reflect enforcement priorities. Chicago Sun Times ran a story about exceptionally high crime rates at CTA stations, but the "crime spike" turned out to be turnstile jumping. 
-  + https://web.archive.org/web/20130303021058/http://www.suntimes.com/opinions/letters/18515250-474/story-misses-the-mark-on-cta-crime.html 
++ Any time you see a hospital that advertises high surgical success rates, ask whether that means they have the best surgeons or that they only take easy cases.
+
++ Crime Statistics always reflect enforcement priorities. Chicago Sun Times ran a story about exceptionally high crime rates at CTA stations, but the "crime spike" turned out to be turnstile jumping.
+  + https://web.archive.org/web/20130303021058/http://www.suntimes.com/opinions/letters/18515250-474/story-misses-the-mark-on-cta-crime.html
   + http://wbezdata.tumblr.com/post/44257873024/cta-sun-times-get-in-data-fight
 
 + 311 calls are not a random sample of lived experiences https://nextcity.org/daily/entry/who-is-most-likely-dial-311
 
-+ In the 70s, researchers looked at admissions rates at UC Berkeley and found that women were far, far more likely to be rejected. A closer examination revealed that women were more likely to apply to more competitive programs, so department by department, there wasn’t evidence of discrimination. This is a classic in statistics texts. http://vudlab.com/simpsons/ 
++ In the 70s, researchers looked at admissions rates at UC Berkeley and found that women were far, far more likely to be rejected. A closer examination revealed that women were more likely to apply to more competitive programs, so department by department, there wasn’t evidence of discrimination. This is a classic in statistics texts. http://vudlab.com/simpsons/
 
 ## N/A is Data Too
-Maps, IP addresses, and generalizations:  
-+ https://splinternews.com/how-an-internet-mapping-glitch-turned-a-random-kansas-f-1793856052 
+Maps, IP addresses, and generalizations:
++ https://splinternews.com/how-an-internet-mapping-glitch-turned-a-random-kansas-f-1793856052
 + https://splinternews.com/this-is-the-new-digital-center-of-the-united-states-1793856143
 + https://source.opennews.org/articles/distrust-your-data
-+ https://www.buzzfeed.com/ryanhatesthis/who-watches-more-porn-republicans-or-democrats 
-+ https://www.vox.com/2014/4/21/5636040/whats-the-matter-with-kansas-and-porn 
++ https://www.buzzfeed.com/ryanhatesthis/who-watches-more-porn-republicans-or-democrats
++ https://www.vox.com/2014/4/21/5636040/whats-the-matter-with-kansas-and-porn
 
-# Understand Your Data
-+ 538 had to [retract a story on broadband reach](https://fivethirtyeight.com/features/we-used-broadband-data-we-shouldnt-have-heres-what-went-wrong/) because they didn't understand the data they were working from.
+## Understand Your Data
++ 538 had to [retract a story on broadband reach](https://fivethirtyeight.com/features/we-used-broadband-data-we-shouldnt-have-heres-what-went-wrong/) because they didn't understand the data they were working from. Asking good questions helps you avoid drawing conclusions that the data can't actually support.
+
+# Be Skeptical of Surveys
+
+## What did you ask first?
+Pew has a lot of great research about survey design. One thing they've established is that question order changes how people respond to questions. In 2003, Americans were more likely to say they support civil unions if they had already been asked whether they support gay marriage. Read their full report on [questionnaire design](http://www.pewresearch.org/methodology/u-s-survey-research/questionnaire-design/#question-order) for more findings. 
+
+
+
+
+
+## What was the question?
+
+<blockquote class="twitter-tweet" data-lang="en"><p lang="en" dir="ltr">Keeping my powder dry on this one. I&#39;d like to see how the question was worded. Did it use the word &quot;source,&quot; without defining it? It&#39;s a term of art with a specific meaning that may have been misunderstood by some respondents. <a href="https://t.co/X6qzf3TA6x">https://t.co/X6qzf3TA6x</a></p>&mdash; Scott Klein (@kleinmatic) <a href="https://twitter.com/kleinmatic/status/1100495475688521728?ref_src=twsrc%5Etfw">February 26, 2019</a></blockquote>
+<script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
 
 
 # Not Yet Organized Notes
@@ -72,17 +86,13 @@ The Fires (Joe Flood) -- The Fires is one of a few excellent stories about the f
 
     https://qz.com/122921/the-chart-tim-cook-doesnt-want-you-to-see/ -- QZ on a very disingenous Apple chart.
 
-    
+
 
 This is closely related to the ecological fallacy: if I tell you that states with more foreign born residents have more wealthy households, what’s your next question? (Are foreign born people more likely to be wealthy? No.) An older study showed that there was a positive state-by-state correlation between literacy and foreign born populations: areas with high immigrant populations were likely to be more literate. What you don’t know is whether immigrants are likely to be more literate.
 
-http://blog.statwing.com/the-ecological-fallacy/ http://andrewgelman.com/2013/02/03/heuristics-for-identifying-ecological-fallacies/
+http://blog.statwing.com/the-ecological-fallacy/ |  http://andrewgelman.com/2013/02/03/heuristics-for-identifying-ecological-fallacies/
 
-Question order changes how people respond to questions. This is over a decade old now, but in '03, Americans were more likely to say they support civil unions if you already asked them if they support gay marriage.
 
-    http://www.pewresearch.org/methodology/u-s-survey-research/questionnaire-design/#question-order
-
-Pew has a lot of great research about survey design.
 
 ## Books
 + [How To Lie With Statistics](http://www.amazon.com/How-Lie-Statistics-Darrell-Huff/dp/0393310728), Darrell Huff  
@@ -91,9 +101,9 @@ Pew has a lot of great research about survey design.
 + [The Tiger That Isn't](http://www.amazon.com/The-Tiger-That-Isnt-Through/dp/1861978391), Blastland and Dilnot  
 + [The Victory Lab](http://www.thevictorylab.com/), Sasha Issenberg  
 + [The Numbers Game](http://www.amazon.com/The-Numbers-Game-Everything-Soccer/dp/0143124560), Anderson and Sally  
-+ [The Signal and The Noise](http://www.amazon.com/The-Signal-Noise-Predictions-Fail-but/dp/0143125087), Nate Silver 
++ [The Signal and The Noise](http://www.amazon.com/The-Signal-Noise-Predictions-Fail-but/dp/0143125087), Nate Silver
 
-## Articles 
+## Articles
 + [Distrust Your Data: Jacob Harris on Six Ways to Make Mistakes with Data](http://envnewsbits.info/2014/05/29/distrust-your-data-jacob-harris-on-six-ways-to-make-mistakes-with-data/)
 + [Bad Science](http://www.badscience.net/), Ben Goldacre  
 + The [Data Journalism](https://ethics.journalists.org/topics/data-journalism/) module at [ONA ethics](https://ethics.journalists.org/)
@@ -133,4 +143,3 @@ I haven’t listened to the presentations, but the Markkula Center did an event 
 
 Finally, I’ve used this piece on scraping a time or two in my digital ethics class:
 + https://gijn.org/2015/08/12/on-the-ethics-of-web-scraping-and-data-journalism/
-
