@@ -78,8 +78,9 @@ Pew has a lot of great research about survey design. One thing they've establish
 
 ## What was the question again?
 
+Before you report on a survey, especially one with dramatic findings, make sure the actual questions line up with your reporting. 
+
 <blockquote class="twitter-tweet" data-lang="en"><p lang="en" dir="ltr">Keeping my powder dry on this one. I&#39;d like to see how the question was worded. Did it use the word &quot;source,&quot; without defining it? It&#39;s a term of art with a specific meaning that may have been misunderstood by some respondents. <a href="https://t.co/X6qzf3TA6x">https://t.co/X6qzf3TA6x</a></p>&mdash; Scott Klein (@kleinmatic) <a href="https://twitter.com/kleinmatic/status/1100495475688521728?ref_src=twsrc%5Etfw">February 26, 2019</a></blockquote>
-<script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
 
 
 # Charts, tho!
