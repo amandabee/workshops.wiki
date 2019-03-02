@@ -3,7 +3,7 @@ There are a whole lot of different ways to misunderstand or be duped by data. Th
 Your job, as a reporter, is to put the data in context. Sometimes that means making an honest decision about whether or not maps are even the right way to tell the story, because [how you tell a story matters](https://archives.cjr.org/cover_story/dark_shadows.php).
 
 # For Starters
-The Quartz [guide to bad data](https://github.com/Quartz/bad-data-guide) is an excellent round up of ways data goes bad and how to work with it responsibly. Samantha Sunne's review of [challenges and possible pitfalls of data journalism](https://www.americanpressinstitute.org/publications/reports/strategy-studies/challenges-data-journalism/)  is another nice overview.
+The Quartz [guide to bad data](https://github.com/Quartz/bad-data-guide) is an excellent round up of ways data goes bad and how to work with it responsibly. Samantha Sunne's review of [challenges and possible pitfalls of data journalism](https://www.americanpressinstitute.org/publications/reports/strategy-studies/challenges-data-journalism/)  is another nice overview, as is Jacob Harris's summary of [Six Ways to Make Mistakes with Data](https://source.opennews.org/articles/distrust-your-data/)
 
 ## Correlation is not Causation
 
