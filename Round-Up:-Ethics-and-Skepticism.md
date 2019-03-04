@@ -3,7 +3,9 @@ There are a whole lot of different ways to misunderstand or be duped by data. Th
 Your job, as a reporter, is to put the data in context. Sometimes that means making an honest decision about whether or not maps are even the right way to tell the story, because [how you tell a story matters](https://archives.cjr.org/cover_story/dark_shadows.php).
 
 # For Starters
-The Quartz [guide to bad data](https://github.com/Quartz/bad-data-guide) is an excellent round up of ways data goes bad and how to work with it responsibly. Samantha Sunne's review of [challenges and possible pitfalls of data journalism](https://www.americanpressinstitute.org/publications/reports/strategy-studies/challenges-data-journalism/)  is another nice overview, as is Jacob Harris's summary of [Six Ways to Make Mistakes with Data](https://source.opennews.org/articles/distrust-your-data/)
+The Quartz [guide to bad data](https://github.com/Quartz/bad-data-guide) is an excellent round up of ways data goes bad and how to work with it responsibly. Samantha Sunne's review of [challenges and possible pitfalls of data journalism](https://www.americanpressinstitute.org/publications/reports/strategy-studies/challenges-data-journalism/)  is another nice overview, as is Jacob Harris's summary of [Six Ways to Make Mistakes with Data](https://source.opennews.org/articles/distrust-your-data/).
+
+Alberto Cairo's [round up of bad data journalism](http://www.thefunctionalart.com/2014/05/some-data-journalism-is-just-datum.html) is full of great examples of irresponsible charts, headlines the data doesn't support
 
 ## Correlation is not Causation
 
@@ -56,6 +58,8 @@ Newsrooms cherry pick data, too. After the Wall Street Journal published a story
 I tell you that states with more foreign born residents have more wealthy households, what’s your next question? (Are foreign born people more likely to be wealthy? No.) One study found a positive state-by-state correlation between literacy and foreign born populations: areas with high immigrant populations were likely to be more literate. That does not mean that immigrants are more likely to be literate.
 
 Statwing's blog has a nice overview of [the ecological fallacy](http://blog.statwing.com/the-ecological-fallacy/) and Statistics Professor Andrew Gelman [added some thoughs](http://andrewgelman.com/2013/02/03/heuristics-for-identifying-ecological-fallacies/)
+
+There are a few studies that indicate that the best way to reduce urban bicycle injuries is to increase the number of riders (citation needed -- if you have one I'm all ears) and some [contested](https://injuryprevention.bmj.com/content/9/4/380) research that indicates that helmet laws discourage cycling. One logical conclusion is that, while individual adults should be encouraged to wear helmets, mandatory helmet laws actually make cycling less safe in the big picture. I need to distill the citations on that but I have, in the past, seen data on both (and this is just an anecdote anyhow). But more than one person has come to [some funny conclusions](http://www.howiechong.com/journal/2014/2/bike-helmets) from that research. 
 
 ## N/A is Data Too
 
