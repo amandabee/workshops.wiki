@@ -3,7 +3,9 @@ There are a whole lot of different ways to misunderstand or be duped by data. Th
 Your job, as a reporter, is to put the data in context. Sometimes that means making an honest decision about whether or not maps are even the right way to tell the story, because [how you tell a story matters](https://archives.cjr.org/cover_story/dark_shadows.php).
 
 # For Starters
-The Quartz [guide to bad data](https://github.com/Quartz/bad-data-guide) is an excellent round up of ways data goes bad and how to work with it responsibly. Samantha Sunne's review of [challenges and possible pitfalls of data journalism](https://www.americanpressinstitute.org/publications/reports/strategy-studies/challenges-data-journalism/)  is another nice overview.
+The Quartz [guide to bad data](https://github.com/Quartz/bad-data-guide) is an excellent round up of ways data goes bad and how to work with it responsibly. Samantha Sunne's review of [challenges and possible pitfalls of data journalism](https://www.americanpressinstitute.org/publications/reports/strategy-studies/challenges-data-journalism/)  is another nice overview, as is Jacob Harris's summary of [Six Ways to Make Mistakes with Data](https://source.opennews.org/articles/distrust-your-data/).
+
+Alberto Cairo's [round up of bad data journalism](http://www.thefunctionalart.com/2014/05/some-data-journalism-is-just-datum.html) is full of great examples of irresponsible charts, headlines the data doesn't support
 
 ## Correlation is not Causation
 
@@ -57,6 +59,8 @@ I tell you that states with more foreign born residents have more wealthy househ
 
 Statwing's blog has a nice overview of [the ecological fallacy](http://blog.statwing.com/the-ecological-fallacy/) and Statistics Professor Andrew Gelman [added some thoughs](http://andrewgelman.com/2013/02/03/heuristics-for-identifying-ecological-fallacies/)
 
+There are a few studies that indicate that the best way to reduce urban bicycle injuries is to increase the number of riders (citation needed -- if you have one I'm all ears) and some [contested](https://injuryprevention.bmj.com/content/9/4/380) research that indicates that helmet laws discourage cycling. One logical conclusion is that, while individual adults should be encouraged to wear helmets, mandatory helmet laws actually make cycling less safe in the big picture. I need to distill the citations on that but I have, in the past, seen data on both (and this is just an anecdote anyhow). But more than one person has come to [some funny conclusions](http://www.howiechong.com/journal/2014/2/bike-helmets) from that research. Also keep in mind that readers are bad at nuance, so when Vox published a story on [helmet laws](https://www.vox.com/2014/5/16/5720762/stop-forcing-people-to-wear-bike-helmets) a lot of people started hollering that Vox was saying cyclists shouldn't wear helmets. 
+
 ## N/A is Data Too
 
 Look up 850 Bryant Street in San Francisco and see if you can guess why an exceptional number of [crimes in San Francisco](https://data.sfgov.org/Public-Safety/Police-Department-Incident-Reports-2018-to-Present/wg3w-h783) are mapped to that address.
@@ -78,8 +82,9 @@ Pew has a lot of great research about survey design. One thing they've establish
 
 ## What was the question again?
 
+Before you report on a survey, especially one with dramatic findings, make sure the actual questions line up with your reporting. 
+
 <blockquote class="twitter-tweet" data-lang="en"><p lang="en" dir="ltr">Keeping my powder dry on this one. I&#39;d like to see how the question was worded. Did it use the word &quot;source,&quot; without defining it? It&#39;s a term of art with a specific meaning that may have been misunderstood by some respondents. <a href="https://t.co/X6qzf3TA6x">https://t.co/X6qzf3TA6x</a></p>&mdash; Scott Klein (@kleinmatic) <a href="https://twitter.com/kleinmatic/status/1100495475688521728?ref_src=twsrc%5Etfw">February 26, 2019</a></blockquote>
-<script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
 
 
 # Charts, tho!
