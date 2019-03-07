@@ -31,7 +31,7 @@ The National Historical Geographic Information System ([NHGIS](https://www.nhgis
 [Lyzi "Bonecrusher" Diamond@lyzidiamond](https://twitter.com/lyzidiamond/status/1071627800967139328)
 > Y'all. ZIP codes are not defined areas. Addresses have ZIP codes. The definition of a "ZIP code" is a list of addresses. And there are lots of different ways to take a bunch of points and turn them into a polygon.
 
-More on that: [So you want to map zipcode](https://github.com/iandees/wtf-zipcodes)
+More on that: [So you want to map zipcodes](https://github.com/iandees/wtf-zipcodes).
 
 ### City and County
 Who maintains these boundaries? The city? county? community board? Do you know (or can you guess) which agency is responsible for the boundary files? Check their websites.
