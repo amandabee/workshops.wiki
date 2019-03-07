@@ -49,3 +49,5 @@ Other good places to get help:
 *   [Stack Overflow](https://stackoverflow.com) is an excellent place to ask specific programming questions, but expect a lot of huffing and puffing if you aren't following the advice here about how to ask good questions (or Stack Overflow's own [excellent post on the same](https://stackoverflow.com/help/how-to-ask).
 *   Tweet questions. Tag them #dataskills
 *   Join [gis.stackoverflow.com](https://gis.stackoverflow.com) – that is where you're going to get help for QGIS and PostGIS question.
+
+<iframe src="https://giphy.com/embed/4O0a9Tm7rgUfK" width="480" height="353" frameBorder="0" class="giphy-embed" allowFullScreen></iframe>
