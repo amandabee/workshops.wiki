@@ -4,6 +4,12 @@ If you're using Carto to map points (rather than shapes), you're guaranteed to h
 
 This is a rough round up of options. I welcome edits that maintain the general tone and priorities here!
 
+[Geocodio](https://www.geocod.io/) offers 2,500 free lookups per day and then charges 50 cents per thousand after that. ProPublica has a [write up of their tests of Geocodio](https://www.propublica.org/nerds/the-ticket-trap-news-app-front-to-back-david-eads-propublica-illinois) and a few others. There's even a [Geocodio R package](https://github.com/hrbrmstr/rgeocodio). 
+
+[Pelias](https://www.pelias.io/) requires some IT to set it up, but once you've done that you have only infrastructure limitations - no license fees or rate limits. And it's very well-documented. 
+
+
++ 
 + https://geocode.localfocus.nl/ is new and promising.
 + Peter Aldhous has a great [refine geocoder](https://github.com/paldhous/refine-geocoder)
 + [GPS Visualizer](http://www.gpsvisualizer.com/geocoder/)
@@ -38,7 +44,7 @@ The PostGIS Tiger geocodershould be unaffected by limits, but it's unclear to me
 I think it is worth reaching out to the UC Berkeley Cartography and GIS Education (CAGE) Lab, to see if they will do the geocoding for you.
 
 ## R
-R is super powerful but the learning curve is super steep. If you're ready to get to know R, start by getting [RStudio](http://www.rstudio.com/). Seriously. Don't try to use R without it.  R's `ggmap` uses Google's geocoding API, which has a limit of 2500 queries per 24 hour period, but that is workable if you have some lead time.
+R is super powerful but the learning curve is super steep. If you're ready to get to know R, start by getting [RStudio](http://www.rstudio.com/). Seriously. Don't try to use R without it.  R's `ggmap` uses Google's geocoding API, which has a limit of 2500 queries per 24 hour period, but that is workable if you have some lead time. You will have to provide a credit card when you sign up for your Google API key so check their policy before you power through thousands of addresses.
 
 Here's a quick and dirty example:
 
@@ -50,6 +56,9 @@ Here's a quick and dirty example:
 
 
 That worked just fine -- it added `lat` and `lon` columns to my data frame. NB. `paste()` is very similar to Excel or Calc's `=CONCATENATE()`
+
+## Geocodio R Package
+https://github.com/hrbrmstr/rgeocodio
 
 ## Data Science Toolkit
 If you've never installed a Python package before, take a look at my [CSVkit installation instructions](./Tutorial:-Installing-CSVKit). If you've never even used the command line, you might need someone who is game to help you find your way around.
