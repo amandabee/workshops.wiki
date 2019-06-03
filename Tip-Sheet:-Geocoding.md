@@ -1,21 +1,17 @@
-If you're mapping points, you need latitude and longitude coordinates. Geocoding is the process of matching individual addresses to latitude/longitude points that can be mapped. If you're mapping shapes (states, counties, countries), you need the [Shapefiles tip sheet](https://github.com/amandabee/workshops/wiki/Tip-Sheet:-Shapefiles).
+If you're mapping points, you need latitude and longitude coordinates. Geocoding is the process of matching individual addresses to latitude/longitude points that can be mapped. If you're mapping shapes (states, counties, countries), you should take a look at the [Shapefiles tip sheet](https://github.com/amandabee/workshops/wiki/Tip-Sheet:-Shapefiles).
 
-If you're using Carto to map points (rather than shapes), you're guaranteed to hit the cap on their free geocoding service. Honestly, if you have the money, their [rates are competitive](https://cartodb.com/terms#geocodings) and you should go ahead and pay for their excellent services. If, however, you don't have the money, or you didn't realize you should be rationing your requests until it was too late, all is not lost.
-
-This is a rough round up of options. I welcome edits that maintain the general tone and priorities here!
+This is a rough round up of options. I welcome edits!
 
 [Geocodio](https://www.geocod.io/) offers 2,500 free lookups per day and then charges 50 cents per thousand after that. ProPublica has a [write up of their tests of Geocodio](https://www.propublica.org/nerds/the-ticket-trap-news-app-front-to-back-david-eads-propublica-illinois) and a few others. There's even a [Geocodio R package](https://github.com/hrbrmstr/rgeocodio). 
 
 [Pelias](https://www.pelias.io/) requires some IT to set it up, but once you've done that you have only infrastructure limitations - no license fees or rate limits. And it's very well-documented. 
 
-
-+ 
 + https://geocode.localfocus.nl/ is new and promising.
 + Peter Aldhous has a great [refine geocoder](https://github.com/paldhous/refine-geocoder)
 + [GPS Visualizer](http://www.gpsvisualizer.com/geocoder/)
 + Fusion Tables will do it, but their terms of service say you have to use that data on a Google Map.
 + Geocoder.us Will do one address at a time, or you can pay for a batch
-+ CartoDB gives you a bunch free and you can pay for more.
++ Carto gives you a bunch with their basic account and you can pay for more.
 + More [suggestions](https://stackoverflow.com/questions/373383/geocoding-libraries)
 
 ## Promising rumors
