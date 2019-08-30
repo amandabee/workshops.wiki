@@ -4,6 +4,9 @@ Getting the data to begin with is usually a much bigger challenge than telling t
 ## Health and Science
 [Food Stamps](http://www.marketplace.org/topics/economy/maps-food-stamps) - Marketplace made a pretty nice map of state by state policies. After one semester of fundamentals, we might not have the tools to do quite such a clean map, but we can certainly create a state by state policy map with details that appear on mouseover.
 
+[Geography of loss](https://www.sciencemag.org/news/2019/08/geography-loss-global-look-uneven-toll-suicide) - a global look at the uneven toll of suicide from Science. 
+
+
 ## Business
 [FCC Consolidation](http://www.freepress.net/blog/2014/03/24/fccs-big-move-curb-media-consolidation) -- to build this map you'd need a Shapefile or KML with the outlines of each FCC market. Fortunately, the FCC does publish [that boundary data](http://www.fcc.gov/encyclopedia/study-area-boundary-data-collection), so a simple map of one aspect of operating agreements is well within students' reach.  
 [Whiskey Market Consolidation](http://www.marketplace.org/topics/business/numbers/bourbon-or-scotch-you-may-surprised-who-owns-your-favorite-whiskey) is probably out of reach but with an assist from a data coach an interactive version of this is definitely possible. 
