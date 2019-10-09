@@ -4,7 +4,9 @@ This is a rough round up of options. I welcome edits!
 
 [Geocodio](https://www.geocod.io/) offers 2,500 free lookups per day and then charges 50 cents per thousand after that. ProPublica has a [write up of their tests of Geocodio](https://www.propublica.org/nerds/the-ticket-trap-news-app-front-to-back-david-eads-propublica-illinois) and a few others. There's even a [Geocodio R package](https://github.com/hrbrmstr/rgeocodio). 
 
-[Pelias](https://www.pelias.io/) requires some IT to set it up, but once you've done that you have only infrastructure limitations - no license fees or rate limits. And it's very well-documented. 
+[OpenCage](https://opencagedata.com/) also has a limit of 2,500 lookups per day, a decent API and pretty forgiving limits on the paid tiers.
+
+[Pelias](https://www.pelias.io/) requires some IT to set it up, but once you've done that you have only infrastructure limitations - no license fees or rate limits. And it's very well-documented.
 
 + https://geocode.localfocus.nl/ is new and promising.
 + Peter Aldhous has a great [refine geocoder](https://github.com/paldhous/refine-geocoder)
