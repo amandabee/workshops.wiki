@@ -1,5 +1,7 @@
 I've done a lot of project and product management in my life and I've learned to be really flexible about it (mostly because engineers always have strong feelings) but most organizations can benefit from some structure, tools and frameworks. That said, tools are only as powerful as their operators, and frameworks are just tools, too. Every project and organization has to find the right balance but if you aren't using the tools you're just going to frustrate yourself and everyone else. 
 
+--> excellent roundup of [resources for remote orgs](https://newsnerdery.org/resources/) <--
+
 ## Tools:
 * Asana, Monday, and Trello all use the same basic "board" structure
 * Airtable feels more spreadsheet like and sometimes that structure resonates better with folks. You can also create "board" views if you want. 
