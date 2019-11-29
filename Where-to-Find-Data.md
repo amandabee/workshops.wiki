@@ -3,7 +3,7 @@ Where should you look for reliable data?
 This is a wiki -- all you need to contribute is a Github account -- so please feel free to chime in!
 
 ## Know your rights
-If you can't find what you need in public data, you might have to ask for it. And when you do, it helps to know your rights. [Reporters Committee for Freedom of the Press](http://www.rcfp.org) has lots of information on US laws. The Global Investigative Journalism Network maintains a list of [freedom of infomration laws around the world](https://gijn.org/2017/09/04/tips-and-resources-for-setting-information-free-gijns-new-global-guide/).
+If you can't find what you need in public data, you might have to ask for it. And when you do, it helps to know your rights. [Reporters Committee for Freedom of the Press](http://www.rcfp.org) has lots of information on US laws. The Global Investigative Journalism Network maintains a list of [freedom of information laws around the world](https://gijn.org/2017/09/04/tips-and-resources-for-setting-information-free-gijns-new-global-guide/).
 
 If you can't find public data and the agency that keeps it won't just hand it over, you might need to turn to FOIA.
 
