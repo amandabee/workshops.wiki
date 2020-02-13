@@ -14,6 +14,11 @@ R's ggmap package [includes geocoding](https://stackoverflow.com/questions/18456
 
 The [Census](http://geocoding.geo.census.gov/geocoder/?form) will take batches of 1000 at a time. There's a nice walk through [below](#census) if you want a usage example.
 
+[Datawrapper](https://www.datawrapper.de/) will do small batches for free (*tk: how many?*), which is a great option if you're using their tools to make a map display. 
+
+**Don't want to DIY?** Depending on the project, it may be worth reaching out to the UC Berkeley Cartography and GIS Education (CAGE) Lab, to see if they will do the geocoding for you. Your local university may have similar programs. *note: feel free to add suggestions*
+
+
 ## Promising Rumors
 Below are suggestions that should be tested out but might work for your needs. If you, or someone you love, uses one of these, please feel free to add information on limitations, to help folks decide on the best option for them.
 
@@ -21,21 +26,16 @@ Below are suggestions that should be tested out but might work for your needs. I
 * Texas A&M offers a [free service](http://geoservices.tamu.edu/Services/Geocode/) *tk: limitations?*.
 * Luke Peterson wrote an [excel module](https://github.com/lukewp/dstk_excel) that he uses.  
 * In NYC [GOAT](http://a030-goat.nyc.gov/goat/userguide.aspx#f1b), which is maintained by the Department of City Planning, is worth taking a look at.  
-
-
-I have no idea who is behind [Find Latitude and Longitude](http://www.findlatitudeandlongitude.com/batch-geocode/) but it does a great job with small batches for free.
-
-The PostGIS Tiger geocodershould be unaffected by limits, but it's unclear to me whether it will geocode intersections without a zip code being provided.
-
-I think it is worth reaching out to the UC Berkeley Cartography and GIS Education (CAGE) Lab, to see if they will do the geocoding for you.
-
-
+* I have no idea who is behind [Find Latitude and Longitude](http://www.findlatitudeandlongitude.com/batch-geocode/) but it does a great job with small batches for free.
+* The PostGIS Tiger geocodershould be unaffected by limits, but it's unclear to me whether it will geocode intersections without a zip code being provided.
 + https://geocode.localfocus.nl/ is new and promising.
 + Peter Aldhous has a great [refine geocoder](https://github.com/paldhous/refine-geocoder)
 + [GPS Visualizer](http://www.gpsvisualizer.com/geocoder/)
 + Fusion Tables will do it, but their terms of service say you have to use that data on a Google Map.
-+ Geocoder.us Will do one address at a time, or you can pay for a batch
-+ Carto gives you a bunch with their basic account and you can pay for more.
+
+## Paid Services
++ <Geocoder.us> can give you one address at a time or let you pay for batches.
++ Carto packages all include some volume of geocoding.
 
 # Examples of use
 
