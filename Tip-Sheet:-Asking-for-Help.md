@@ -1,6 +1,4 @@
-# Asking good questions
-
-Learning how to ask for help is more important than actually learning how to use any one tool well. If you challenge yourself (and you should challenge yourself), you're eventually going to get stuck. And when you get stuck, it is 100% okay to ask for help getting unstuck!
+Learning how to ask for help is more important than actually learning how to use any one tool well. If you challenge yourself (and you should challenge yourself), you're eventually going to get stuck. And when you get stuck, it is 100% okay to ask for help getting unstuck! You can save everyone time and frustration by learning how to ask good questions. 
 
 ProPublica's Sisi Wei wrote a great [intro to asking questions](https://www.propublica.org/nerds/how-to-ask-programming-questions). You should read it. 
 
