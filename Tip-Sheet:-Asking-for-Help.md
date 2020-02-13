@@ -1,10 +1,10 @@
 # Asking good questions
 
-Learning how to ask for help is more important than actually learning how to use any one tool well today. If you challenge yourself (and you should challenge yourself), you're eventually going to get stuck.
+Learning how to ask for help is more important than actually learning how to use any one tool well. If you challenge yourself (and you should challenge yourself), you're eventually going to get stuck. And when you get stuck, it is 100% okay to ask for help getting unstuck!
 
-ProPublica's Sisi Wei has a great [intro to asking questions](https://www.propublica.org/nerds/how-to-ask-programming-questions).
+ProPublica's Sisi Wei wrote a great [intro to asking questions](https://www.propublica.org/nerds/how-to-ask-programming-questions). You should read it. 
 
-Questions like these are hard to answer:
+## Questions like these are hard to answer:
 
 > I've been trying for the past couple of hours to figure out what exactly I'm doing wrong with the assignment. My spreadsheet is attached — can you tell me what I'm doing wrong?
 
