@@ -26,12 +26,17 @@ The US [Census provides shapefiles](https://www.census.gov/geo/maps-data/data/ti
 
 The National Historical Geographic Information System ([NHGIS](https://www.nhgis.org/) ) provides, free of charge, aggregate census data and GIS-compatible boundary files for the United States between 1790 and 2013.
 
+
 #### A word about zipcodes
 
 [Lyzi "Bonecrusher" Diamond@lyzidiamond](https://twitter.com/lyzidiamond/status/1071627800967139328)
 > Y'all. ZIP codes are not defined areas. Addresses have ZIP codes. The definition of a "ZIP code" is a list of addresses. And there are lots of different ways to take a bunch of points and turn them into a polygon.
 
 More on that: [So you want to map zipcodes](https://github.com/iandees/wtf-zipcodes).
+
+### State Political Geographies
+
+[MGGG](https://github.com/mggg-states) has high-quality precinct-level shapefiles matched with various other political geographies for a decent number of states. [OpenPrecincts](https://openprecincts.org/) has precinct-level shapefiles, some matched with election results, for a handful of states too. The [Voting Election and Science Team](https://dataverse.harvard.edu/dataverse/electionscience) updates their data often with new shapefiles, although these ones sometimes have topology errors and missing data for certain counties. 
 
 ### City and County
 Who maintains these boundaries? The city? county? community board? Do you know (or can you guess) which agency is responsible for the boundary files? Check their websites.
