@@ -1,3 +1,1 @@
-This is where I keep the tipsheets and guides that I keep coming back to in my teaching.
-
-This is a public wiki so you're more than welcome to make edits, or to [report issues](https://github.com/amandabee/workshops/issues). 
+This started as a place where I (@amandabee) could keep tipsheets and guides I use when I teach, but this is a public wiki! Edits and [issue reports](https://github.com/amandabee/workshops/issues) are welcome and encouraged.
