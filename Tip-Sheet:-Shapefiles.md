@@ -34,9 +34,11 @@ The National Historical Geographic Information System ([NHGIS](https://www.nhgis
 
 More on that: [So you want to map zipcodes](https://github.com/iandees/wtf-zipcodes).
 
-### State Political Geographies
+### Voting Precincts and Political Geographies
 
 [MGGG](https://github.com/mggg-states) has high-quality precinct-level shapefiles matched with various other political geographies for a decent number of states. [OpenPrecincts](https://openprecincts.org/) has precinct-level shapefiles, some matched with election results, for a handful of states too. The [Voting Election and Science Team](https://dataverse.harvard.edu/dataverse/electionscience) updates their data often with new shapefiles, although these ones sometimes have topology errors and missing data for certain counties. 
+
+Every 10 years, the Census releases shapefiles of VTDs (voter tabulation districts). This is the authoritative source on precinct shapes. But because precinct boundaries can change between elections, after it's been released for a few years the Census' VTDs can be fairly inaccurate. 
 
 ### City and County
 Who maintains these boundaries? The city? county? community board? Do you know (or can you guess) which agency is responsible for the boundary files? Check their websites.
