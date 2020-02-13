@@ -10,13 +10,16 @@ This is a community resource. Edits are welcome! If you favor a resource that is
 
 [Pelias](https://www.pelias.io/) requires some IT to set it up, but once you've done that you have only infrastructure limitations - no license fees or rate limits. And it's very well-documented.
 
+R's ggmap package [includes geocoding](https://stackoverflow.com/questions/18456075/how-can-i-batch-geocode-street-addresses-from-a-csv-file-in-to-r). There's a nice walk through [below](#r) if you want a snapshot of one way to use it. 
 
 ## Promising Rumors
 These are suggestions that should be tested out but might work for your needs.
 
 Mike Stucka's [command line geocoder](https://github.com/PalmBeachPost/postgeo) uses Google's engine and Python 2. 
 
-R's ggmap package [does geocoding](https://stackoverflow.com/questions/18456075/how-can-i-batch-geocode-street-addresses-from-a-csv-file-in-to-r). [Scroll Down](#r) for a snapshot of how I've used it.
+
+## Geocodio R Package
+https://github.com/hrbrmstr/rgeocodio
 
 The [Data Science Toolkit](http://www.datasciencetoolkit.org/developerdocs#street2coordinates) includes a geocoder. [Mapbox has a tutorial](https://www.mapbox.com/blog/mapping-google-doc-spreadsheet/) that comes highly recommended.
 
@@ -46,9 +49,10 @@ I think it is worth reaching out to the UC Berkeley Cartography and GIS Educatio
 + Geocoder.us Will do one address at a time, or you can pay for a batch
 + Carto gives you a bunch with their basic account and you can pay for more.
 
+# Examples of use
 
 ## R
-R is super powerful but the learning curve is super steep. If you're ready to get to know R, start by getting [RStudio](http://www.rstudio.com/). Seriously. Don't try to use R without it.  R's `ggmap` uses Google's geocoding API, which has a limit of 2500 queries per 24 hour period, but that is workable if you have some lead time. You will have to provide a credit card when you sign up for your Google API key so check their policy before you power through thousands of addresses.
+R is super powerful but the learning curve is definitely steep. If you're ready to get to know R, start by getting [RStudio](http://www.rstudio.com/). Seriously. Don't try to use R without it. R's `ggmap` uses Google's geocoding API, which has a limit of 2500 queries per 24 hour period, but that is workable if you have some lead time. You will have to provide a credit card when you sign up for your Google API key so check their policy before you power through thousands of addresses.
 
 Here's a quick and dirty example:
 
@@ -58,15 +62,9 @@ Here's a quick and dirty example:
     prek.sites <- cbind(prek.sites, geocode(prek.sites$fulladdy))
     write.csv(prek.sites,'PreK_geocoded.csv')
 
-
 That worked just fine -- it added `lat` and `lon` columns to my data frame. NB. `paste()` is very similar to Excel or Calc's `=CONCATENATE()`
 
-## Geocodio R Package
-https://github.com/hrbrmstr/rgeocodio
-
 ## Data Science Toolkit
-If you've never installed a Python package before, take a look at my [CSVkit installation instructions](./Tutorial:-Installing-CSVKit). If you've never even used the command line, you might need someone who is game to help you find your way around.
+If you've never installed a Python package before, these [CSVkit installation instructions](./Tutorial:-Installing-CSVKit) might help. If you've never even used the command line, you might need someone who is game to help you find your way around. 
 
-I'll take a stab at `dstk` next time I have some addresses to geocode.
-
-    pip install --user dstk
+*Note:* It would be great to add a usage example for `dstk`!
