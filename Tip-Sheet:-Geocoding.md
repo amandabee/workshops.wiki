@@ -1,6 +1,6 @@
 If you're mapping points, you need latitude and longitude coordinates. Geocoding is the process of matching individual addresses to latitude/longitude points that can be mapped. If you're mapping shapes (states, counties, countries), you should take a look at the [Shapefiles tip sheet](https://github.com/amandabee/workshops/wiki/Tip-Sheet:-Shapefiles).
 
-This is a rough round up of options. I welcome edits!
+This is a community resource. Edits are welcome! If you favor a resource that isn't shown here or find that the terms or availability of something here has changed, by all means, help keep this resource up to date.
 
 [Geocodio](https://www.geocod.io/) offers 2,500 free lookups per day and then charges 50 cents per thousand after that. ProPublica has a [write up of their tests of Geocodio](https://www.propublica.org/nerds/the-ticket-trap-news-app-front-to-back-david-eads-propublica-illinois) and a few others. There's even a [Geocodio R package](https://github.com/hrbrmstr/rgeocodio). 
 
