@@ -27,7 +27,7 @@ All we know is that you're using QGIS, or R, or Open Refine. We don't know what 
 ## These details will make your question much easier to answer!
 
 *   What steps will reproduce the problem? (Sometimes this means actually walking through the steps again, until you reach the problem. Do that! Note each step that you take, so that someone else can follow your path and hit the same wall or see what you're missing.)
-*   If you're working with code or data, we probably need to see your data to reproduce the problem! Put your code or data into a [gist](http://gist.github.com) or [pastebin](http://paste.debian.net/) and include a link with your question.
+*   If you're working with code or data, we probably need to see your data to reproduce the problem! Put your code or data into a [gist](http://gist.github.com) or [pastebin](http://paste.debian.net/) and include a link with your question. [Cant's share your data](#sample_data)? Skip down for suggestions on that. 
 *   What is the expected output?
 *   What do you see instead? **If you are working in code and you see an error message, we need to know what that says.**
 *   What version of the software are you using?
@@ -46,8 +46,18 @@ You're always welcome to ask me for help. When you're stuck on a technical probl
 Other good places to get help:
 
 *   [NICAR-L](https://www.ire.org/resource-center/listservs/subscribe-nicar-l/) is indispensable for connecting with other journalists who are doing innovative data and interactive reporting. Get on the list now.
-*   [Stack Overflow](https://stackoverflow.com) is an excellent place to ask specific programming questions, but expect a lot of huffing and puffing if you aren't following the advice here about how to ask good questions (or Stack Overflow's own [excellent post on the same](https://stackoverflow.com/help/how-to-ask).
+*   [Stack Overflow](https://stackoverflow.com) is an excellent place to ask specific programming questions, but expect a lot of huffing and puffing if you aren't following the advice here about how to ask good questions or Stack Overflow's own [excellent post on the same](https://stackoverflow.com/help/how-to-ask).
 *   Tweet questions. Tag them #dataskills
 *   Join [gis.stackoverflow.com](https://gis.stackoverflow.com) – that is where you're going to get help for QGIS and PostGIS question.
 
-<iframe src="https://giphy.com/embed/4O0a9Tm7rgUfK" width="480" height="353" frameBorder="0" class="giphy-embed" allowFullScreen></iframe>
+## Sample Data
+
+It isn't always appropriate to share your data, especially if you're asking for help with a reporting project on a public forum. 
+
+And if your data is large or ornate, it can help everyone if you can distill a smaller data chunk that will allow others to reproduce your problem quickly. Do you still have the problem if you only use 10 lines and drop any extraneous columns?
+
+Sometimes the process of distilling a modest sample data set will guide you to the problem itself, or at least give you more insight into the problem. 
+
+
+<https://giphy.com/embed/4O0a9Tm7rgUfK>
+
