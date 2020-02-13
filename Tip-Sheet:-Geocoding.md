@@ -10,30 +10,18 @@ This is a community resource. Edits are welcome! If you favor a resource that is
 
 [Pelias](https://www.pelias.io/) requires some IT to set it up, but once you've done that you have only infrastructure limitations - no license fees or rate limits. And it's very well-documented.
 
-R's ggmap package [includes geocoding](https://stackoverflow.com/questions/18456075/how-can-i-batch-geocode-street-addresses-from-a-csv-file-in-to-r). There's a nice walk through [below](#r) if you want a snapshot of one way to use it. 
+R's ggmap package [includes geocoding](https://stackoverflow.com/questions/18456075/how-can-i-batch-geocode-street-addresses-from-a-csv-file-in-to-r). There's a nice walk through [below](#r) if you want a usage example. 
+
+The [Census](http://geocoding.geo.census.gov/geocoder/?form) will take batches of 1000 at a time. There's a nice walk through [below](#census) if you want a usage example.
 
 ## Promising Rumors
-These are suggestions that should be tested out but might work for your needs.
+Below are suggestions that should be tested out but might work for your needs. If you, or someone you love, uses one of these, please feel free to add information on limitations, to help folks decide on the best option for them.
 
-Mike Stucka's [command line geocoder](https://github.com/PalmBeachPost/postgeo) uses Google's engine and Python 2. 
+* Mike Stucka's [command line geocoder](https://github.com/PalmBeachPost/postgeo) uses Google's engine and Python 2.
+* Texas A&M offers a [free service](http://geoservices.tamu.edu/Services/Geocode/) *tk: limitations?*.
+* Luke Peterson wrote an [excel module](https://github.com/lukewp/dstk_excel) that he uses.  
+* In NYC [GOAT](http://a030-goat.nyc.gov/goat/userguide.aspx#f1b), which is maintained by the Department of City Planning, is worth taking a look at.  
 
-
-## Geocodio R Package
-https://github.com/hrbrmstr/rgeocodio
-
-The [Data Science Toolkit](http://www.datasciencetoolkit.org/developerdocs#street2coordinates) includes a geocoder. [Mapbox has a tutorial](https://www.mapbox.com/blog/mapping-google-doc-spreadsheet/) that comes highly recommended.
-
-Texas A&M offers a [free service](http://geoservices.tamu.edu/Services/Geocode/).
-
-Luke Peterson wrote an [excel module](https://github.com/lukewp/dstk_excel) that he uses.  
-
-In NYC [GOAT](http://a030-goat.nyc.gov/goat/userguide.aspx#f1b), which is maintained by the Department of City Planning, is worth taking a look at.  
-
-The [Census](http://geocoding.geo.census.gov/geocoder/?form) will take batches of 1000 at a time. Look for the "Address Batch" link in the left-hand nav bar. Have more than 1000? Consider [`split`](http://ss64.com/bash/split.html)! Formatting matters. The Census provides a very handy, if cryptic, sample file at <http://geocoding.geo.census.gov/geocoder/Addresses.csv>:
-
-> 1,4600 Silver Hill Rd,Suitland,MD,20746
-
-What they mean is that you should submit a CSV in the form `id, street address, city, state, zip`. If your addresses are broken out differently, take a look at some of my favorite [spreadsheet functions](./Tip-Sheet:-Spreadsheets) for ideas about good tools for dividing and recombining columns.
 
 I have no idea who is behind [Find Latitude and Longitude](http://www.findlatitudeandlongitude.com/batch-geocode/) but it does a great job with small batches for free.
 
@@ -64,7 +52,16 @@ Here's a quick and dirty example:
 
 That worked just fine -- it added `lat` and `lon` columns to my data frame. NB. `paste()` is very similar to Excel or Calc's `=CONCATENATE()`
 
+## Census
+The [Census](http://geocoding.geo.census.gov/geocoder/?form) will take batches of 1000 at a time. Look for the "Address Batch" link in the left-hand nav bar. Have more than 1000? Consider [`split`](http://ss64.com/bash/split.html)! Formatting matters. The Census provides a very handy, if cryptic, sample file at <http://geocoding.geo.census.gov/geocoder/Addresses.csv>:
+
+> 1,4600 Silver Hill Rd,Suitland,MD,20746
+
+What they mean is that you should submit a CSV in the form `id, street address, city, state, zip`. If your addresses are broken out differently, take a look at some of my favorite [spreadsheet functions](./Tip-Sheet:-Spreadsheets) for ideas about good tools for dividing and recombining columns.
+
 ## Data Science Toolkit
+The [Data Science Toolkit](http://www.datasciencetoolkit.org/developerdocs#street2coordinates) includes a geocoder. [Mapbox has a tutorial](https://www.mapbox.com/blog/mapping-google-doc-spreadsheet/) that comes highly recommended.
+
 If you've never installed a Python package before, these [CSVkit installation instructions](./Tutorial:-Installing-CSVKit) might help. If you've never even used the command line, you might need someone who is game to help you find your way around. 
 
 *Note:* It would be great to add a usage example for `dstk`!
