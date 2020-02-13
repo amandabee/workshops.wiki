@@ -2,6 +2,8 @@ If you're mapping points, you need latitude and longitude coordinates. Geocoding
 
 This is a community resource. Edits are welcome! If you favor a resource that isn't shown here or find that the terms or availability of something here has changed, by all means, help keep this resource up to date.
 
+## Geocoders
+
 [Geocodio](https://www.geocod.io/) offers 2,500 free lookups per day and then charges 50 cents per thousand after that. ProPublica has a [write up of their tests of Geocodio](https://www.propublica.org/nerds/the-ticket-trap-news-app-front-to-back-david-eads-propublica-illinois) and a few others. There's even a [Geocodio R package](https://github.com/hrbrmstr/rgeocodio). 
 
 [OpenCage](https://opencagedata.com/) also has a limit of 2,500 lookups per day, a decent API and pretty forgiving limits on the paid tiers.
