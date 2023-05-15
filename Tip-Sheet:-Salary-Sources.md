@@ -1,4 +1,4 @@
-May 2023: this was originally published by AIR, [Researching Compensation Data]9https://airmedia.org/tools/researching-compensation-data) along with [Salary Transparency Matters](https://airmedia.org/tools/salary-transparency-matters). I'm moving it over so I can update it as appropriate.
+May 2023: this was originally published by AIR, [Researching Compensation Data](https://airmedia.org/tools/researching-compensation-data) along with [Salary Transparency Matters](https://airmedia.org/tools/salary-transparency-matters). I'm moving it over so I can update it as appropriate.
 
 ***
 
