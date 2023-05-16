@@ -2,7 +2,7 @@ May 2023: this was originally published by AIR, [Researching Compensation Data](
 
 ***
 
-When AIR first [overhauled our rate guides](https://airmedia.org/tools/all-our-rate-guides) in 2019, we wrote up a [post for Source](https://source.opennews.org/articles/heres-what-ive-learned-about-media-salaries-and-pa/) with a whole round up of sources on compensation data. Since then, a few more great resources have surfaced and we thought it would be helpful to capture those, too. 
+When I [overhauled AIR's rate guides](https://airmedia.org/tools/all-our-rate-guides) in 2019, I wrote up a [post for Source](https://source.opennews.org/articles/heres-what-ive-learned-about-media-salaries-and-pa/) with a whole round up of sources on compensation data. Since then, a few more great resources have surfaced and we thought it would be helpful to capture those, too. 
 
 There’s [no substitute for community](https://airmedia.org/community) when you’re finding your way in a new corner of the industry, so we always recommend posting a query to the AIR forums or our Slack. (If you’d rather ask anonymously, reach out to any [AIR staffer](https://airmedia.org/about/staff) and we’ll post your query for you.) 
 
